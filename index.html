@@ -657,81 +657,230 @@
             </div>
         </section>
 
-        <!-- TECHNICAL SKILLS SECTION -->
-        <section id="skills" class="py-20 bg-navy-900/40 border-y border-slate-800/80">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                
-                <div class="text-center max-w-3xl mx-auto mb-16 space-y-2">
-                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest">Technical Competencies</h2>
-                    <p class="text-3xl sm:text-4xl font-extrabold text-white">Skills &amp; Toolkit</p>
-                    <div class="w-12 h-1 bg-cyanAccent mx-auto rounded-full mt-2"></div>
+        <!-- ENHANCED TECHNICAL SKILLS SECTION -->
+<section id="skills" class="py-20 bg-navy-900/40 border-y border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-12 space-y-2">
+            <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest">Technical Competencies</h2>
+            <p class="text-3xl sm:text-4xl font-extrabold text-white">Skills &amp; PhD Research Toolkit</p>
+            <div class="w-12 h-1 bg-cyanAccent mx-auto rounded-full mt-2"></div>
+        </div>
+
+        <!-- CATEGORY FILTER BUTTONS -->
+        <div class="flex flex-wrap justify-center gap-2 mb-12" id="skill-filters">
+            <button class="skill-filter-btn px-4 py-2 rounded-xl text-xs font-mono font-bold bg-cyanAccent text-navy-950 shadow-lg shadow-cyanAccent/20 transition-all" data-category="all">
+                All Skills
+            </button>
+            <button class="skill-filter-btn px-4 py-2 rounded-xl text-xs font-mono font-bold bg-navy-800/80 border border-slate-700 text-slate-300 hover:text-white hover:border-cyanAccent transition-all" data-category="ml-ai">
+                Machine Learning &amp; XAI
+            </button>
+            <button class="skill-filter-btn px-4 py-2 rounded-xl text-xs font-mono font-bold bg-navy-800/80 border border-slate-700 text-slate-300 hover:text-white hover:border-cyanAccent transition-all" data-category="analytics">
+                Data Science &amp; BI
+            </button>
+            <button class="skill-filter-btn px-4 py-2 rounded-xl text-xs font-mono font-bold bg-navy-800/80 border border-slate-700 text-slate-300 hover:text-white hover:border-cyanAccent transition-all" data-category="cyber">
+                Cybersecurity &amp; Trust
+            </button>
+            <button class="skill-filter-btn px-4 py-2 rounded-xl text-xs font-mono font-bold bg-navy-800/80 border border-slate-700 text-slate-300 hover:text-white hover:border-cyanAccent transition-all" data-category="tools">
+                Cloud &amp; Engineering
+            </button>
+        </div>
+
+        <!-- ENHANCED SKILLS CARDS GRID -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            
+            <!-- Card 1: Machine Learning & XAI -->
+            <div class="skill-card p-6 rounded-2xl glass-card space-y-5 transition-all duration-300" data-category="ml-ai">
+                <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-brain text-cyanAccent text-xl"></i>
+                        <h3 class="font-bold text-white text-base">ML &amp; Explainable AI</h3>
+                    </div>
+                    <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-cyanAccent/10 text-cyanAccent border border-cyanAccent/30">PhD Core</span>
                 </div>
 
-                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                    
-                    <div class="p-6 rounded-2xl glass-card space-y-4">
-                        <div class="flex items-center gap-3 border-b border-slate-800 pb-3">
-                            <i class="fa-solid fa-brain text-cyanAccent text-xl"></i>
-                            <h3 class="font-bold text-white">Machine Learning</h3>
+                <div class="space-y-3">
+                    <div>
+                        <div class="flex justify-between text-xs font-mono mb-1">
+                            <span class="text-slate-300">Supervised &amp; Unsupervised ML</span>
+                            <span class="text-cyanAccent font-bold">Advanced</span>
                         </div>
-                        <div class="flex flex-wrap gap-2 text-xs font-mono">
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">Scikit-learn</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">XGBoost</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">Random Forest</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">SVM</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">Logistic Regression</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">SMOTE</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">GridSearchCV</span>
+                        <div class="w-full h-1.5 bg-navy-950 rounded-full overflow-hidden">
+                            <div class="w-[92%] h-full bg-gradient-to-r from-cyanAccent to-sky-400 rounded-full"></div>
                         </div>
                     </div>
 
-                    <div class="p-6 rounded-2xl glass-card space-y-4">
-                        <div class="flex items-center gap-3 border-b border-slate-800 pb-3">
-                            <i class="fa-solid fa-network-wired text-violetAccent text-xl"></i>
-                            <h3 class="font-bold text-white">Deep Learning &amp; XAI</h3>
+                    <div>
+                        <div class="flex justify-between text-xs font-mono mb-1">
+                            <span class="text-slate-300">XAI Frameworks (SHAP / LIME)</span>
+                            <span class="text-cyanAccent font-bold">Research Focus</span>
                         </div>
-                        <div class="flex flex-wrap gap-2 text-xs font-mono">
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">TensorFlow</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">Keras</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">Neural Networks</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">SHAP</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">Ensemble Methods</span>
+                        <div class="w-full h-1.5 bg-navy-950 rounded-full overflow-hidden">
+                            <div class="w-[88%] h-full bg-gradient-to-r from-cyanAccent to-sky-400 rounded-full"></div>
                         </div>
                     </div>
+                </div>
 
-                    <div class="p-6 rounded-2xl glass-card space-y-4">
-                        <div class="flex items-center gap-3 border-b border-slate-800 pb-3">
-                            <i class="fa-solid fa-chart-column text-emeraldAccent text-xl"></i>
-                            <h3 class="font-bold text-white">Analytics &amp; Code</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2 text-xs font-mono">
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">Python</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">SQL</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">JavaScript</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">Pandas / NumPy</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">Power BI</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">Tableau</span>
-                        </div>
-                    </div>
-
-                    <div class="p-6 rounded-2xl glass-card space-y-4">
-                        <div class="flex items-center gap-3 border-b border-slate-800 pb-3">
-                            <i class="fa-solid fa-screwdriver-wrench text-amber-400 text-xl"></i>
-                            <h3 class="font-bold text-white">Tools &amp; Cloud</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2 text-xs font-mono">
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">Jupyter</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">Google Colab</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">VS Code</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">Git / GitHub</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">AWS</span>
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-slate-300 border border-slate-700">GCP</span>
-                        </div>
-                    </div>
-
+                <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800/60 text-[11px] font-mono">
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Scikit-learn</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">XGBoost</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Random Forest</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">SVM</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">SMOTE</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">GridSearchCV</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Label Noise</span>
                 </div>
             </div>
-        </section>
+
+            <!-- Card 2: Deep Learning & Neural Nets -->
+            <div class="skill-card p-6 rounded-2xl glass-card space-y-5 transition-all duration-300" data-category="ml-ai">
+                <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-network-wired text-violetAccent text-xl"></i>
+                        <h3 class="font-bold text-white text-base">Deep Learning</h3>
+                    </div>
+                    <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-violetAccent/10 text-violetAccent border border-violetAccent/30">Applied</span>
+                </div>
+
+                <div class="space-y-3">
+                    <div>
+                        <div class="flex justify-between text-xs font-mono mb-1">
+                            <span class="text-slate-300">Neural Network Architectures</span>
+                            <span class="text-violetAccent font-bold">Proficient</span>
+                        </div>
+                        <div class="w-full h-1.5 bg-navy-950 rounded-full overflow-hidden">
+                            <div class="w-[82%] h-full bg-gradient-to-r from-violetAccent to-purple-400 rounded-full"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-xs font-mono mb-1">
+                            <span class="text-slate-300">Anomaly &amp; Outlier Detection</span>
+                            <span class="text-violetAccent font-bold">High Focus</span>
+                        </div>
+                        <div class="w-full h-1.5 bg-navy-950 rounded-full overflow-hidden">
+                            <div class="w-[86%] h-full bg-gradient-to-r from-violetAccent to-purple-400 rounded-full"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800/60 text-[11px] font-mono">
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">TensorFlow</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Keras</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">MLP / ANN</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Pattern Recognition</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Model Evaluation</span>
+                </div>
+            </div>
+
+            <!-- Card 3: Data Analytics & BI -->
+            <div class="skill-card p-6 rounded-2xl glass-card space-y-5 transition-all duration-300" data-category="analytics">
+                <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-chart-column text-emeraldAccent text-xl"></i>
+                        <h3 class="font-bold text-white text-base">Data &amp; Analytics</h3>
+                    </div>
+                    <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-emeraldAccent/10 text-emeraldAccent border border-emeraldAccent/30">Industry</span>
+                </div>
+
+                <div class="space-y-3">
+                    <div>
+                        <div class="flex justify-between text-xs font-mono mb-1">
+                            <span class="text-slate-300">Data Pipelines &amp; Mining</span>
+                            <span class="text-emeraldAccent font-bold">Advanced</span>
+                        </div>
+                        <div class="w-full h-1.5 bg-navy-950 rounded-full overflow-hidden">
+                            <div class="w-[95%] h-full bg-gradient-to-r from-emeraldAccent to-teal-400 rounded-full"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-xs font-mono mb-1">
+                            <span class="text-slate-300">BI &amp; Executive Dashboards</span>
+                            <span class="text-emeraldAccent font-bold">Expert</span>
+                        </div>
+                        <div class="w-full h-1.5 bg-navy-950 rounded-full overflow-hidden">
+                            <div class="w-[90%] h-full bg-gradient-to-r from-emeraldAccent to-teal-400 rounded-full"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800/60 text-[11px] font-mono">
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Python</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">SQL</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Pandas / NumPy</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Power BI</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Tableau</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">ETL Pipelines</span>
+                </div>
+            </div>
+
+            <!-- Card 4: Cybersecurity & Trust -->
+            <div class="skill-card p-6 rounded-2xl glass-card space-y-5 transition-all duration-300" data-category="cyber">
+                <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-shield-halved text-rose-400 text-xl"></i>
+                        <h3 class="font-bold text-white text-base">Cybersecurity &amp; Trust</h3>
+                    </div>
+                    <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-rose-500/10 text-rose-400 border border-rose-500/30">Certified</span>
+                </div>
+
+                <div class="space-y-3">
+                    <div>
+                        <div class="flex justify-between text-xs font-mono mb-1">
+                            <span class="text-slate-300">Intrusion Detection Concepts</span>
+                            <span class="text-rose-400 font-bold">Proficient</span>
+                        </div>
+                        <div class="w-full h-1.5 bg-navy-950 rounded-full overflow-hidden">
+                            <div class="w-[80%] h-full bg-gradient-to-r from-rose-500 to-pink-400 rounded-full"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-xs font-mono mb-1">
+                            <span class="text-slate-300">Ethical Hacking Fundamentals</span>
+                            <span class="text-rose-400 font-bold">Certified</span>
+                        </div>
+                        <div class="w-full h-1.5 bg-navy-950 rounded-full overflow-hidden">
+                            <div class="w-[85%] h-full bg-gradient-to-r from-rose-500 to-pink-400 rounded-full"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800/60 text-[11px] font-mono">
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Security Analytics</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">ADBI Certified</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">PFTP Hacking</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Data Privacy</span>
+                    <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Threat Detection</span>
+                </div>
+            </div>
+
+            <!-- Card 5: Engineering & Tools -->
+            <div class="skill-card p-6 rounded-2xl glass-card space-y-5 transition-all duration-300 md:col-span-2 lg:col-span-4" data-category="tools">
+                <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-screwdriver-wrench text-amber-400 text-xl"></i>
+                        <h3 class="font-bold text-white text-base">Development Tools, Environment &amp; Cloud</h3>
+                    </div>
+                    <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-amber-400/10 text-amber-400 border border-amber-400/30">Infrastructure</span>
+                </div>
+
+                <div class="flex flex-wrap gap-2 text-xs font-mono">
+                    <span class="px-3 py-1.5 rounded-lg bg-navy-950 text-slate-200 border border-slate-700/80 flex items-center gap-2"><i class="fa-brands fa-python text-amber-400"></i> Python 3.x</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-navy-950 text-slate-200 border border-slate-700/80 flex items-center gap-2"><i class="fa-solid fa-database text-cyanAccent"></i> SQL (PostgreSQL / MySQL)</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-navy-950 text-slate-200 border border-slate-700/80 flex items-center gap-2"><i class="fa-brands fa-git-alt text-orange-500"></i> Git &amp; GitHub</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-navy-950 text-slate-200 border border-slate-700/80 flex items-center gap-2"><i class="fa-brands fa-aws text-amber-400"></i> AWS Cloud</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-navy-950 text-slate-200 border border-slate-700/80 flex items-center gap-2"><i class="fa-brands fa-google text-rose-400"></i> Google Cloud (GCP)</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-navy-950 text-slate-200 border border-slate-700/80 flex items-center gap-2"><i class="fa-solid fa-terminal text-emeraldAccent"></i> Jupyter Lab / Colab</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-navy-950 text-slate-200 border border-slate-700/80 flex items-center gap-2"><i class="fa-solid fa-code text-sky-400"></i> VS Code</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-navy-950 text-slate-200 border border-slate-700/80 flex items-center gap-2"><i class="fa-brands fa-js text-yellow-400"></i> JavaScript</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
 
         <!-- CERTIFICATIONS & HONORS SECTION -->
         <section id="achievements" class="py-20">
