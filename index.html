@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Azeem Ahmed Khan | Data Scientist &amp; PhD Researcher</title>
+    <title>Azeem Ahmed Khan | Agentic AI, ML &amp; Cybersecurity Researcher</title>
     <link rel="icon" type="image/png" href="logo.png">
     <link rel="apple-touch-icon" href="logo.png">
     <!-- Tailwind CSS CDN -->
@@ -20,12 +20,12 @@
                 extend: {
                     colors: {
                         navy: {
-                            950: '#070a12',
-                            900: '#0f172a',
-                            800: '#1e293b',
-                            700: '#334155',
+                            950: '#050811',
+                            900: '#0b1222',
+                            800: '#162036',
+                            700: '#273654',
                         },
-                        cyanAccent: '#0ea5e9',
+                        cyanAccent: '#06b6d4',
                         violetAccent: '#8b5cf6',
                         emeraldAccent: '#10b981',
                     },
@@ -41,39 +41,46 @@
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #070a12;
+            background-color: #050811;
             color: #f8fafc;
+            background-image:
+                radial-gradient(circle at 15% 15%, rgba(6, 182, 212, 0.08), transparent 35%),
+                radial-gradient(circle at 85% 20%, rgba(139, 92, 246, 0.08), transparent 35%),
+                linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
         }
 
         .glass-nav {
-            background: rgba(15, 23, 42, 0.85);
+            background: rgba(11, 18, 34, 0.85);
             backdrop-filter: blur(16px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            border-bottom: 1px solid rgba(6, 182, 212, 0.14);
         }
 
         .glass-card {
-            background: rgba(30, 41, 59, 0.45);
+            background: rgba(15, 23, 42, 0.65);
             backdrop-filter: blur(14px);
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(148, 163, 184, 0.12);
+            box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.04);
         }
 
         .glass-card:hover {
-            border-color: rgba(14, 165, 233, 0.35);
-            box-shadow: 0 12px 35px -10px rgba(14, 165, 233, 0.2);
+            border-color: rgba(6, 182, 212, 0.45);
+            box-shadow: 0 14px 36px -12px rgba(6, 182, 212, 0.22);
         }
 
         ::-webkit-scrollbar {
             width: 8px;
         }
         ::-webkit-scrollbar-track {
-            background: #070a12;
+            background: #050811;
         }
         ::-webkit-scrollbar-thumb {
-            background: #1e293b;
+            background: #162036;
             border-radius: 4px;
         }
         ::-webkit-scrollbar-thumb:hover {
-            background: #0ea5e9;
+            background: #06b6d4;
         }
     </style>
 </head>
@@ -85,15 +92,15 @@
             <div class="flex items-center justify-between h-20">
                 
                 <a href="#home" class="flex items-center gap-3 group">
-                    <span class="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyanAccent to-violetAccent flex items-center justify-center text-navy-950 font-black text-lg shadow-lg shadow-cyanAccent/20 group-hover:scale-105 transition-transform duration-300">
+                    <span class="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyanAccent via-sky-400 to-violetAccent flex items-center justify-center text-navy-950 font-black text-lg shadow-lg shadow-cyanAccent/25 group-hover:scale-105 transition-transform duration-300">
                         AK
                     </span>
                     <div class="flex flex-col">
                         <span class="text-base font-bold tracking-tight text-white group-hover:text-cyanAccent transition-colors">
                             Azeem Ahmed Khan
                         </span>
-                        <span class="text-[9px] tracking-tighter text-slate-400 font-mono">
-                            Data Scientist &amp; PhD Researcher
+                        <span class="text-[9px] tracking-wider uppercase text-cyanAccent/80 font-mono">
+                            NODE // AI · XAI · CYBER
                         </span>
                     </div>
                 </a>
@@ -139,9 +146,9 @@
                     
                     <!-- Hero Info Text -->
                     <div class="lg:col-span-7 text-center lg:text-left space-y-6">
-                        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-cyanAccent/30 bg-cyanAccent/10 text-cyanAccent text-xs font-semibold uppercase tracking-wider">
+                        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-cyanAccent/30 bg-cyanAccent/10 text-cyanAccent text-xs font-mono font-semibold uppercase tracking-wider">
                             <span class="w-2 h-2 rounded-full bg-emeraldAccent animate-pulse"></span>
-                            Seeking Fully Funded PhD Positions (ML / AI / Cybersecurity / XAI)
+                            FUNDED PHD TRACK · AGENTIC XAI &amp; CYBER-ANOMALY DEFENSE
                         </div>
 
                         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight">
@@ -149,11 +156,11 @@
                         </h1>
 
                         <p class="text-xl sm:text-2xl font-semibold text-slate-200">
-                            Data Scientist &amp; PhD Aspirant | Machine Learning, Cybersecurity, XAI &amp; Anomaly Detection
+                            Data Scientist &amp; PhD Researcher | Explainable ML, Anomaly Detection &amp; Security Analytics
                         </p>
 
                         <p class="text-slate-400 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
-                            Currently completing an MSc in Data Science at the <strong class="text-slate-200">University of East London</strong>. Dedicated to advancing research across <span class="text-cyanAccent font-medium">Machine Learning</span>, <span class="text-violetAccent font-medium">Explainable AI (XAI)</span>, <span class="text-emeraldAccent font-medium">Cybersecurity</span>, and <span class="text-amber-400 font-medium">Anomaly Detection</span>.
+                            MSc Data Science candidate at the <strong class="text-slate-200">University of East London</strong> building interpretable, noise-resilient machine learning systems for high-stakes financial and security environments.
                         </p>
 
                         <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
@@ -162,7 +169,7 @@
                                 <i class="fa-solid fa-download text-sm group-hover:translate-y-0.5 transition-transform"></i>
                                 Download Resume
                             </a>
-                            <a href="#phd-focus" class="w-full sm:w-auto px-8 py-3.5 rounded-xl border border-slate-700 bg-navy-900/80 hover:bg-navy-800 text-slate-200 font-semibold transition-all text-center">
+                            <a href="#phd-focus" class="w-full sm:w-auto px-8 py-3.5 rounded-xl border border-cyanAccent/30 bg-navy-900/80 hover:bg-navy-800 text-slate-200 font-semibold transition-all text-center">
                                 View Research Statement
                             </a>
                         </div>
@@ -171,7 +178,7 @@
                     <!-- Profile Headshot Column -->
                     <div class="lg:col-span-5 flex justify-center">
                         <div class="relative group">
-                            <div class="absolute -inset-2 rounded-[2.5rem] bg-gradient-to-tr from-cyanAccent via-violetAccent to-emeraldAccent opacity-60 group-hover:opacity-90 blur-xl transition duration-500"></div>
+                            <div class="absolute -inset-2 rounded-[2.5rem] bg-gradient-to-tr from-cyanAccent via-violetAccent to-emeraldAccent opacity-55 group-hover:opacity-90 blur-xl transition duration-500"></div>
 
                             <div class="relative rounded-3xl overflow-hidden border-2 border-cyanAccent/40 bg-navy-900 w-72 h-96 sm:w-80 sm:h-[27rem] shadow-2xl flex items-center justify-center">
                                 <img src="WhatsApp Image 2026-11-26 at 10.48.32 AM_2.jpeg" 
@@ -179,19 +186,19 @@
                                      class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500"
                                      onerror="if(!this.dataset.triedAlt){this.dataset.triedAlt='1';this.src='WhatsApp Image 2026-11-26 at 10.48.32 AM.jpeg';}else{this.onerror=null;this.src='https://placehold.co/400x520/0f172a/0ea5e9?text=Azeem+Ahmed+Khan';}">
 
-                                <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-transparent to-transparent"></div>
+                                <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-transparent to-transparent"></div>
 
-                                <div class="absolute bottom-4 left-4 right-4 p-3.5 rounded-2xl bg-navy-950/90 border border-slate-700/80 backdrop-blur-md flex items-center justify-between">
+                                <div class="absolute bottom-4 left-4 right-4 p-3.5 rounded-2xl bg-navy-950/90 border border-cyanAccent/25 backdrop-blur-md flex items-center justify-between">
                                     <div class="flex items-center gap-2.5">
                                         <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-cyanAccent to-violetAccent text-white flex items-center justify-center text-sm font-bold shadow-md">
-                                            <i class="fa-solid fa-microchip"></i>
+                                            <i class="fa-solid fa-shield-halved"></i>
                                         </div>
                                         <div>
                                             <p class="text-xs font-bold text-white">MSc Data Science</p>
-                                            <p class="text-[10px] text-slate-400">UEL UK</p>
+                                            <p class="text-[10px] font-mono text-cyanAccent">UEL · LONDON</p>
                                         </div>
                                     </div>
-                                    <span class="text-[10px] font-mono px-2 py-1 rounded bg-slate-800 text-emeraldAccent border border-emeraldAccent/30">PhD Applicant</span>
+                                    <span class="text-[10px] font-mono px-2 py-1 rounded bg-emeraldAccent/10 text-emeraldAccent border border-emeraldAccent/30">ACTIVE</span>
                                 </div>
                             </div>
                         </div>
@@ -206,27 +213,36 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
                 <div class="text-center max-w-3xl mx-auto mb-16 space-y-2">
-                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest">About Azeem</h2>
-                    <p class="text-3xl sm:text-4xl font-extrabold text-white">Data Scientist &amp; Aspiring Researcher</p>
+                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest font-mono">// IDENTITY &amp; TELEMETRY</h2>
+                    <p class="text-3xl sm:text-4xl font-extrabold text-white">Bridging Applied Analytics &amp; Research</p>
                     <div class="w-12 h-1 bg-cyanAccent mx-auto rounded-full mt-2"></div>
                 </div>
 
-                <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="grid lg:grid-cols-12 gap-10 items-center">
                     
-                    <div class="lg:col-span-4 flex justify-center">
-                        <div class="p-4 rounded-3xl glass-card border border-slate-700/80 shadow-xl space-y-4 text-center w-full max-w-sm">
-                            <div class="w-44 h-44 mx-auto rounded-full overflow-hidden border-2 border-cyanAccent p-1 bg-navy-900 shadow-lg">
-                                <img src="WhatsApp Image 2026-11-26 at 10.48.32 AM_2.jpeg" 
-                                     alt="Azeem Ahmed Khan Avatar" 
-                                     class="w-full h-full object-cover object-top rounded-full"
-                                     onerror="if(!this.dataset.triedAlt){this.dataset.triedAlt='1';this.src='WhatsApp Image 2026-11-26 at 10.48.32 AM.jpeg';}else{this.onerror=null;this.src='https://placehold.co/200x200/0f172a/0ea5e9?text=Azeem';}">
+                    <div class="lg:col-span-4">
+                        <div class="p-6 rounded-3xl glass-card border border-cyanAccent/20 shadow-xl space-y-4 w-full">
+                            <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                                <span class="text-xs font-mono text-cyanAccent font-bold">AGENT_PROFILE.JSON</span>
+                                <span class="w-2 h-2 rounded-full bg-emeraldAccent"></span>
                             </div>
-                            <div>
-                                <h3 class="text-lg font-bold text-white">Azeem Ahmed Khan</h3>
-                                <p class="text-xs text-slate-400 font-mono">azkhan980@gmail.com</p>
-                            </div>
-                            <div class="flex items-center justify-center gap-2 text-xs font-mono text-cyanAccent bg-navy-950 p-2 rounded-xl">
-                                <i class="fa-solid fa-graduation-cap"></i> MSc DS | UEL London
+                            <div class="space-y-2.5 text-xs font-mono">
+                                <div class="flex justify-between gap-2">
+                                    <span class="text-slate-400">ROLE:</span>
+                                    <span class="text-white">Data Analyst &amp; Researcher</span>
+                                </div>
+                                <div class="flex justify-between gap-2">
+                                    <span class="text-slate-400">CURRENT_ORG:</span>
+                                    <span class="text-cyanAccent">Mansha Brothers</span>
+                                </div>
+                                <div class="flex justify-between gap-2">
+                                    <span class="text-slate-400">DEGREE:</span>
+                                    <span class="text-violetAccent">MSc Data Science</span>
+                                </div>
+                                <div class="flex justify-between gap-2">
+                                    <span class="text-slate-400">EMAIL:</span>
+                                    <span class="text-slate-200 truncate">azkhan980@gmail.com</span>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -234,14 +250,14 @@
                     <!-- About Narrative -->
                     <div class="lg:col-span-8 space-y-6 text-slate-300 text-base leading-relaxed">
                         <p>
-                            I am a <strong class="text-white">Data Scientist and aspiring researcher</strong> currently completing my Master of Science in Data Science at the <span class="text-cyanAccent font-semibold">University of East London</span>. My research focuses on applying machine learning to real-world financial datasets, developing predictive models with explainable AI (XAI) techniques.
+                            I combine hands-on industry data engineering with graduate research at the <span class="text-cyanAccent font-semibold">University of East London</span>, turning messy operational and financial records into transparent, reliable decision systems.
                         </p>
                         <p>
-                            Alongside my academic commitments, I serve as a <strong class="text-white">Data Analyst at Mansha Brothers</strong>, transforming complex datasets into actionable business insights. My background spans data engineering pipelines, predictive behavioral analysis, and enterprise BI dashboard creation across international remote and on-site roles.
+                            As a <strong class="text-white">Data Analyst at Mansha Brothers</strong>—following remote data work with <strong class="text-white">PhoenixiTek</strong> in the US—I build automated data workflows, SQL/Python transformations, and executive BI views while investigating how label noise affects model trustworthiness.
                         </p>
-                        <p class="p-4 rounded-2xl bg-navy-950/80 border border-cyanAccent/30 text-slate-200">
-                            <i class="fa-solid fa-quote-left text-cyanAccent mr-2"></i>
-                            <em>"I am actively seeking a <strong>fully funded PhD position</strong> where I can contribute to fundamental and applied research in Machine Learning, Data Mining, Explainable AI, and Anomaly Detection to build trustworthy, transparent AI solutions for critical real-world applications."</em>
+                        <p class="p-4 rounded-2xl bg-navy-950/85 border border-cyanAccent/30 text-slate-200 font-mono text-sm">
+                            <i class="fa-solid fa-terminal text-cyanAccent mr-2"></i>
+                            <span>TARGET_MISSION: Advance trustworthy AI agents, intrusion/anomaly detection, and explainable ML under real-world data noise.</span>
                         </p>
                     </div>
 
@@ -254,7 +270,7 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
                 <div class="text-center max-w-3xl mx-auto mb-16 space-y-2">
-                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest">Doctoral Research Target</h2>
+                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest font-mono">// DOCTORAL RESEARCH MATRIX</h2>
                     <p class="text-3xl sm:text-4xl font-extrabold text-white">PhD Research Areas &amp; Focus</p>
                     <div class="w-12 h-1 bg-cyanAccent mx-auto rounded-full mt-2"></div>
                 </div>
@@ -263,81 +279,81 @@
                     <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 border-b border-slate-800 pb-6">
                         <div>
                             <span class="px-3 py-1 rounded-md bg-cyanAccent/20 text-cyanAccent text-xs font-mono font-bold">
-                                <i class="fa-solid fa-graduation-cap"></i> Doctoral Research Proposal Focus
+                                <i class="fa-solid fa-microchip"></i> CORE HYPOTHESIS // NOISE-RESILIENT XAI
                             </span>
                             <h3 class="text-2xl sm:text-3xl font-extrabold text-white mt-3">
                                 Transparent, Trustworthy, and Robust AI Systems
                             </h3>
                         </div>
-                        <a href="mailto:azkhan980@gmail.com?subject=PhD%20Position%20Proposal" class="px-6 py-2.5 rounded-xl bg-gradient-to-r from-cyanAccent to-violetAccent text-white text-xs font-bold hover:opacity-90 transition-all text-center">
+                        <a href="mailto:azkhan980@gmail.com?subject=PhD%20Position%20Proposal" class="px-6 py-2.5 rounded-xl bg-gradient-to-r from-cyanAccent to-violetAccent text-white text-xs font-bold hover:opacity-90 transition-all text-center shrink-0">
                             Propose PhD Position / Project
                         </a>
                     </div>
 
                     <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
-                        My primary objective is to secure a <strong class="text-white">fully funded PhD opportunity</strong> focusing on machine learning algorithms that maintain high performance under complex, noisy environments. My MSc dissertation identified <span class="text-cyanAccent font-semibold">instance-dependent label noise</span> in financial data as a key research gap, forming the baseline of my proposed doctoral research.
+                        My proposed doctoral work builds directly on <span class="text-cyanAccent font-semibold">instance-dependent label noise</span> uncovered during my MSc research—designing agentic and ML pipelines that stay accurate, auditable, and resistant to adversarial or noisy signals.
                     </p>
 
                     <!-- Core Doctoral Domains Grid -->
                     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-4">
                         
-                        <div class="p-6 rounded-2xl bg-navy-950/70 border border-slate-800 space-y-3">
+                        <div class="p-6 rounded-2xl bg-navy-950/75 border border-slate-800 space-y-3">
                             <div class="w-10 h-10 rounded-xl bg-cyanAccent/10 text-cyanAccent flex items-center justify-center text-lg">
                                 <i class="fa-solid fa-eye"></i>
                             </div>
                             <h4 class="text-lg font-bold text-white">Explainable AI (XAI)</h4>
                             <p class="text-xs text-slate-400 leading-relaxed">
-                                Implementing SHAP, LIME, and feature attribution techniques to explain complex machine learning decisions.
+                                Auditing black-box and agentic decisions via SHAP, LIME, and post-hoc feature attribution.
                             </p>
                         </div>
 
-                        <div class="p-6 rounded-2xl bg-navy-950/70 border border-slate-800 space-y-3">
+                        <div class="p-6 rounded-2xl bg-navy-950/75 border border-slate-800 space-y-3">
                             <div class="w-10 h-10 rounded-xl bg-violetAccent/10 text-violetAccent flex items-center justify-center text-lg">
                                 <i class="fa-solid fa-shield-cat"></i>
                             </div>
                             <h4 class="text-lg font-bold text-white">Cybersecurity &amp; Trust</h4>
                             <p class="text-xs text-slate-400 leading-relaxed">
-                                Building intrusion detection models, adversarial defense mechanisms, and secure machine learning pipelines.
+                                Intrusion detection, threat telemetry, and defenses against adversarial manipulation.
                             </p>
                         </div>
 
-                        <div class="p-6 rounded-2xl bg-navy-950/70 border border-slate-800 space-y-3">
+                        <div class="p-6 rounded-2xl bg-navy-950/75 border border-slate-800 space-y-3">
                             <div class="w-10 h-10 rounded-xl bg-emeraldAccent/10 text-emeraldAccent flex items-center justify-center text-lg">
                                 <i class="fa-solid fa-triangle-exclamation"></i>
                             </div>
                             <h4 class="text-lg font-bold text-white">Anomaly &amp; Outlier Detection</h4>
                             <p class="text-xs text-slate-400 leading-relaxed">
-                                Identifying rare financial fraud events, imbalanced class handling (SMOTE), and instance-dependent label noise.
+                                Catching rare fraud/security events amid class imbalance and corrupted labels.
                             </p>
                         </div>
 
-                        <div class="p-6 rounded-2xl bg-navy-950/70 border border-slate-800 space-y-3">
+                        <div class="p-6 rounded-2xl bg-navy-950/75 border border-slate-800 space-y-3">
                             <div class="w-10 h-10 rounded-xl bg-amber-400/10 text-amber-400 flex items-center justify-center text-lg">
                                 <i class="fa-solid fa-database"></i>
                             </div>
                             <h4 class="text-lg font-bold text-white">Data Mining &amp; Knowledge</h4>
                             <p class="text-xs text-slate-400 leading-relaxed">
-                                Pattern extraction, feature selection using GridSearchCV and cross-validation across high-dimensional datasets.
+                                Extracting signal from high-dimensional tabular and event streams via cross-validation.
                             </p>
                         </div>
 
-                        <div class="p-6 rounded-2xl bg-navy-950/70 border border-slate-800 space-y-3">
+                        <div class="p-6 rounded-2xl bg-navy-950/75 border border-slate-800 space-y-3">
                             <div class="w-10 h-10 rounded-xl bg-rose-500/10 text-rose-400 flex items-center justify-center text-lg">
                                 <i class="fa-solid fa-chart-line"></i>
                             </div>
                             <h4 class="text-lg font-bold text-white">Financial Data Analytics</h4>
                             <p class="text-xs text-slate-400 leading-relaxed">
-                                Behavioral customer modeling, credit risk evaluation, and churn forecasting using XGBoost, SVM, and Neural Networks.
+                                Risk scoring, behavioral churn modeling, and transaction monitoring under uncertainty.
                             </p>
                         </div>
 
-                        <div class="p-6 rounded-2xl bg-navy-950/70 border border-slate-800 space-y-3">
+                        <div class="p-6 rounded-2xl bg-navy-950/75 border border-slate-800 space-y-3">
                             <div class="w-10 h-10 rounded-xl bg-sky-400/10 text-sky-400 flex items-center justify-center text-lg">
-                                <i class="fa-solid fa-microchip"></i>
+                                <i class="fa-solid fa-robot"></i>
                             </div>
-                            <h4 class="text-lg font-bold text-white">Predictive Analytics</h4>
+                            <h4 class="text-lg font-bold text-white">Agentic &amp; Predictive AI</h4>
                             <p class="text-xs text-slate-400 leading-relaxed">
-                                Designing scalable algorithms (Scikit-learn, TensorFlow) that translate raw data into dependable automated choices.
+                                Multi-step automated workflows backed by verified statistical and neural predictors.
                             </p>
                         </div>
 
@@ -352,7 +368,7 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
                 <div class="text-center max-w-3xl mx-auto mb-16 space-y-2">
-                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest">Academic Credentials</h2>
+                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest font-mono">// ACADEMIC CREDENTIALS</h2>
                     <p class="text-3xl sm:text-4xl font-extrabold text-white">Education</p>
                     <div class="w-12 h-1 bg-cyanAccent mx-auto rounded-full mt-2"></div>
                 </div>
@@ -364,7 +380,7 @@
                         <div class="absolute top-0 right-0 w-32 h-32 bg-cyanAccent/10 rounded-bl-full pointer-events-none group-hover:scale-110 transition-transform"></div>
                         
                         <div class="space-y-4">
-                            <div class="flex items-start justify-between">
+                            <div class="flex items-start justify-between gap-2">
                                 <div>
                                     <span class="px-3 py-1 rounded-full bg-cyanAccent/10 text-cyanAccent text-xs font-mono font-bold">2025 - 2027</span>
                                     <h3 class="text-2xl font-extrabold text-white mt-3">MSc Data Science</h3>
@@ -376,13 +392,12 @@
                             </div>
 
                             <div class="space-y-3 border-t border-slate-800 pt-4">
-                                <p class="text-xs font-bold text-cyanAccent">Key Modules &amp; Dissertation:</p>
+                                <p class="text-xs font-bold text-cyanAccent font-mono">DISSERTATION &amp; MODULES</p>
                                 <p class="text-xs text-slate-300 leading-relaxed">
-                                    <strong>Dissertation:</strong> <em>Predicting Customer Churn in Banking Using ML &amp; Explainable AI Techniques</em>.
+                                    <strong>Thesis:</strong> <em>Predicting Customer Churn in Banking Using ML &amp; Explainable AI</em>.
                                 </p>
                                 <div class="flex flex-wrap gap-1.5 pt-2">
                                     <span class="px-2 py-0.5 rounded bg-navy-800 text-[10px] font-mono text-slate-300">Predictive Analytics</span>
-                                    <span class="px-2 py-0.5 rounded bg-navy-800 text-[10px] font-mono text-slate-300">Machine Learning</span>
                                     <span class="px-2 py-0.5 rounded bg-navy-800 text-[10px] font-mono text-slate-300">Spatial Data</span>
                                     <span class="px-2 py-0.5 rounded bg-navy-800 text-[10px] font-mono text-slate-300">Quantitative Methods</span>
                                 </div>
@@ -395,7 +410,7 @@
                         <div class="absolute top-0 right-0 w-32 h-32 bg-violetAccent/10 rounded-bl-full pointer-events-none group-hover:scale-110 transition-transform"></div>
                         
                         <div class="space-y-4">
-                            <div class="flex items-start justify-between">
+                            <div class="flex items-start justify-between gap-2">
                                 <div>
                                     <span class="px-3 py-1 rounded-full bg-violetAccent/10 text-violetAccent text-xs font-mono font-bold">2021 - 2023</span>
                                     <h3 class="text-2xl font-extrabold text-white mt-3">Bachelor of Business Administration</h3>
@@ -407,14 +422,13 @@
                             </div>
 
                             <div class="space-y-3 border-t border-slate-800 pt-4">
-                                <p class="text-xs font-bold text-violetAccent">Core Focus:</p>
+                                <p class="text-xs font-bold text-violetAccent font-mono">LEVEL 6 FOCUS</p>
                                 <p class="text-xs text-slate-300 leading-relaxed">
-                                    Level 6 qualification centered on Business Analytics, Data-Driven Decision Making, and Strategic Management.
+                                    Quantitative business analysis, strategic decision modeling, and organizational analytics.
                                 </p>
                                 <div class="flex flex-wrap gap-1.5 pt-2">
-                                    <span class="px-2 py-0.5 rounded bg-navy-800 text-[10px] font-mono text-slate-300">Business Analytics</span>
-                                    <span class="px-2 py-0.5 rounded bg-navy-800 text-[10px] font-mono text-slate-300">Strategic Management</span>
                                     <span class="px-2 py-0.5 rounded bg-navy-800 text-[10px] font-mono text-slate-300">Decision Modeling</span>
+                                    <span class="px-2 py-0.5 rounded bg-navy-800 text-[10px] font-mono text-slate-300">Strategy</span>
                                 </div>
                             </div>
                         </div>
@@ -425,7 +439,7 @@
                         <div class="absolute top-0 right-0 w-32 h-32 bg-emeraldAccent/10 rounded-bl-full pointer-events-none group-hover:scale-110 transition-transform"></div>
                         
                         <div class="space-y-4">
-                            <div class="flex items-start justify-between">
+                            <div class="flex items-start justify-between gap-2">
                                 <div>
                                     <span class="px-3 py-1 rounded-full bg-emeraldAccent/10 text-emeraldAccent text-xs font-mono font-bold">2020 - 2021</span>
                                     <h3 class="text-2xl font-extrabold text-white mt-3">Level 3 IFD (Pre-University)</h3>
@@ -437,15 +451,13 @@
                             </div>
 
                             <div class="space-y-3 border-t border-slate-800 pt-4">
-                                <p class="text-xs font-bold text-emeraldAccent">Core Focus &amp; Foundation:</p>
+                                <p class="text-xs font-bold text-emeraldAccent font-mono">COMPUTING &amp; MATH BASE</p>
                                 <p class="text-xs text-slate-300 leading-relaxed">
-                                    Level 3 International Foundation Diploma for Higher Education Studies covering academic research, mathematical methods, and foundational computing skills.
+                                    Academic research methodology, university mathematics, and foundational programming.
                                 </p>
                                 <div class="flex flex-wrap gap-1.5 pt-2">
-                                    <span class="px-2 py-0.5 rounded bg-navy-800 text-[10px] font-mono text-slate-300">Academic Research</span>
                                     <span class="px-2 py-0.5 rounded bg-navy-800 text-[10px] font-mono text-slate-300">University Maths</span>
-                                    <span class="px-2 py-0.5 rounded bg-navy-800 text-[10px] font-mono text-slate-300">Programming (Python)</span>
-                                    <span class="px-2 py-0.5 rounded bg-navy-800 text-[10px] font-mono text-slate-300">Computer Science</span>
+                                    <span class="px-2 py-0.5 rounded bg-navy-800 text-[10px] font-mono text-slate-300">Computing</span>
                                 </div>
                             </div>
                         </div>
@@ -460,15 +472,15 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
                 <div class="text-center max-w-3xl mx-auto mb-16 space-y-2">
-                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest">Dissertation &amp; Projects</h2>
-                    <p class="text-3xl sm:text-4xl font-extrabold text-white">Featured Research Projects</p>
+                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest font-mono">// RESEARCH &amp; SYSTEMS</h2>
+                    <p class="text-3xl sm:text-4xl font-extrabold text-white">Dissertation &amp; Applied Projects</p>
                     <div class="w-12 h-1 bg-cyanAccent mx-auto rounded-full mt-2"></div>
                 </div>
 
                 <!-- MSc Dissertation Card -->
                 <div class="p-8 sm:p-10 rounded-3xl glass-card border border-cyanAccent/30 shadow-2xl space-y-8 relative overflow-hidden mb-12">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyanAccent/20 text-cyanAccent text-xs font-mono font-bold">
-                        <i class="fa-solid fa-star"></i> MSc Dissertation Research Project
+                        <i class="fa-solid fa-star"></i> MSC DISSERTATION // XAI &amp; IMBALANCE
                     </div>
 
                     <div class="grid lg:grid-cols-12 gap-8 items-center">
@@ -477,35 +489,34 @@
                                 Predicting Customer Churn in Banking Using ML &amp; Explainable AI (SHAP)
                             </h3>
                             <p class="text-slate-300 text-base leading-relaxed">
-                                Evaluated five supervised machine learning algorithms (Random Forest, XGBoost, SVM, Neural Networks, and Logistic Regression) on real financial banking datasets. Applied <strong class="text-cyanAccent">SMOTE</strong> to handle severe class imbalance and implemented <strong class="text-violetAccent">SHAP interpretability</strong> to identify key behavioral churn drivers. Identified instance-dependent label noise as a baseline for future doctoral research.
+                                Benchmarked Random Forest, XGBoost, SVM, Neural Networks, and Logistic Regression on banking datasets using <strong class="text-cyanAccent">SMOTE</strong> for class imbalance and <strong class="text-violetAccent">SHAP</strong> for driver attribution, isolating instance-dependent label noise as a core PhD direction.
                             </p>
                             
                             <div class="flex flex-wrap gap-2 pt-2">
-                                <span class="px-3 py-1 rounded-lg bg-navy-900 border border-slate-700 text-xs font-mono text-cyanAccent">Python</span>
                                 <span class="px-3 py-1 rounded-lg bg-navy-900 border border-slate-700 text-xs font-mono text-cyanAccent">XGBoost</span>
                                 <span class="px-3 py-1 rounded-lg bg-navy-900 border border-slate-700 text-xs font-mono text-cyanAccent">Random Forest</span>
-                                <span class="px-3 py-1 rounded-lg bg-navy-900 border border-slate-700 text-xs font-mono text-cyanAccent">SHAP (XAI)</span>
+                                <span class="px-3 py-1 rounded-lg bg-navy-900 border border-slate-700 text-xs font-mono text-cyanAccent">SHAP</span>
                                 <span class="px-3 py-1 rounded-lg bg-navy-900 border border-slate-700 text-xs font-mono text-cyanAccent">SMOTE</span>
                                 <span class="px-3 py-1 rounded-lg bg-navy-900 border border-slate-700 text-xs font-mono text-cyanAccent">GridSearchCV</span>
                             </div>
                         </div>
 
-                        <div class="lg:col-span-4 p-6 rounded-2xl bg-navy-950/80 border border-slate-800 space-y-4 font-mono text-xs">
+                        <div class="lg:col-span-4 p-6 rounded-2xl bg-navy-950/85 border border-slate-800 space-y-4 font-mono text-xs">
                             <div class="flex justify-between items-center border-b border-slate-800 pb-2">
-                                <span class="text-slate-400">Class Imbalance:</span>
-                                <span class="text-emeraldAccent font-bold">SMOTE Applied</span>
+                                <span class="text-slate-400">IMBALANCE_FIX:</span>
+                                <span class="text-emeraldAccent font-bold">SMOTE</span>
                             </div>
                             <div class="flex justify-between items-center border-b border-slate-800 pb-2">
-                                <span class="text-slate-400">XAI Framework:</span>
-                                <span class="text-cyanAccent font-bold">SHAP Values</span>
+                                <span class="text-slate-400">INTERPRETABILITY:</span>
+                                <span class="text-cyanAccent font-bold">SHAP</span>
                             </div>
                             <div class="flex justify-between items-center border-b border-slate-800 pb-2">
-                                <span class="text-slate-400">Best Algorithms:</span>
-                                <span class="text-violetAccent font-bold">XGBoost / Random Forest</span>
+                                <span class="text-slate-400">TOP_MODELS:</span>
+                                <span class="text-violetAccent font-bold">XGBoost / RF</span>
                             </div>
                             <div class="flex justify-between items-center">
-                                <span class="text-slate-400">Research Focus:</span>
-                                <span class="text-white font-bold">Label Noise Mitigation</span>
+                                <span class="text-slate-400">PHD_EXTENSION:</span>
+                                <span class="text-white font-bold">Label Noise</span>
                             </div>
                         </div>
                     </div>
@@ -518,9 +529,9 @@
                             <div class="w-10 h-10 rounded-xl bg-violetAccent/10 text-violetAccent flex items-center justify-center text-lg">
                                 <i class="fa-solid fa-chart-pie"></i>
                             </div>
-                            <h4 class="text-xl font-bold text-white">Sales &amp; Operational Analytics Dashboards</h4>
+                            <h4 class="text-xl font-bold text-white">Enterprise BI &amp; Sales Telemetry</h4>
                             <p class="text-sm text-slate-400 leading-relaxed">
-                                Enterprise data extraction and dashboard reporting using Power BI, Tableau, SQL, and Python for Mansha Brothers.
+                                Automated extraction and executive reporting dashboards for Mansha Brothers operations.
                             </p>
                         </div>
                         <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800">
@@ -533,15 +544,15 @@
                     <div class="p-6 rounded-2xl glass-card space-y-4 flex flex-col justify-between">
                         <div class="space-y-3">
                             <div class="w-10 h-10 rounded-xl bg-emeraldAccent/10 text-emeraldAccent flex items-center justify-center text-lg">
-                                <i class="fa-solid fa-bullhorn"></i>
+                                <i class="fa-solid fa-trophy"></i>
                             </div>
-                            <h4 class="text-xl font-bold text-white">Data-Driven Marketing Analytics Campaign</h4>
+                            <h4 class="text-xl font-bold text-white">Ad-Wars Winning Campaign</h4>
                             <p class="text-sm text-slate-400 leading-relaxed">
-                                Award-winning analytical marketing campaign for Denning International Foundation (1st Place Ad-Wars Winner).
+                                Solo analytical marketing strategy taking 1st place at Denning International Foundation.
                             </p>
                         </div>
                         <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800">
-                            <span class="px-2.5 py-1 rounded bg-navy-800 text-[11px] font-mono text-slate-300">Analytics</span>
+                            <span class="px-2.5 py-1 rounded bg-navy-800 text-[11px] font-mono text-slate-300">Campaign Analytics</span>
                             <span class="px-2.5 py-1 rounded bg-navy-800 text-[11px] font-mono text-slate-300">Python</span>
                         </div>
                     </div>
@@ -551,9 +562,9 @@
                             <div class="w-10 h-10 rounded-xl bg-cyanAccent/10 text-cyanAccent flex items-center justify-center text-lg">
                                 <i class="fa-solid fa-network-wired"></i>
                             </div>
-                            <h4 class="text-xl font-bold text-white">US Digital Datasets Pipeline</h4>
+                            <h4 class="text-xl font-bold text-white">US Digital Data Pipeline</h4>
                             <p class="text-sm text-slate-400 leading-relaxed">
-                                Automated data extraction &amp; cleaning scripts for PhoenixiTek (US Remote) maintaining client dataset integrity.
+                                Remote cleaning and validation workflows for PhoenixiTek US client datasets.
                             </p>
                         </div>
                         <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800">
@@ -572,7 +583,7 @@
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                 
                 <div class="text-center max-w-3xl mx-auto mb-16 space-y-2">
-                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest">Work Experience</h2>
+                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest font-mono">// EXECUTION LOG</h2>
                     <p class="text-3xl sm:text-4xl font-extrabold text-white">Professional History</p>
                     <div class="w-12 h-1 bg-cyanAccent mx-auto rounded-full mt-2"></div>
                 </div>
@@ -591,9 +602,8 @@
                                 <span class="text-sm font-semibold text-slate-400">Mansha Brothers | Karachi, Pakistan</span>
                             </div>
                             <ul class="space-y-2 text-slate-300 text-sm list-disc list-inside leading-relaxed">
-                                <li>Build and maintain data pipelines for sales analytics, operational performance, and executive reporting.</li>
-                                <li>Apply Python and SQL for data extraction, transformation, and analysis to support management decisions.</li>
-                                <li>Develop dashboards using Power BI and Tableau to communicate key findings to non-technical stakeholders.</li>
+                                <li>Maintain sales and operational data pipelines using Python and SQL.</li>
+                                <li>Deliver interactive Power BI and Tableau dashboards for leadership decisions.</li>
                             </ul>
                         </div>
                     </div>
@@ -610,8 +620,8 @@
                                 <span class="text-sm font-semibold text-slate-400">Mansha Brothers | Karachi, Pakistan</span>
                             </div>
                             <ul class="space-y-2 text-slate-300 text-sm list-disc list-inside leading-relaxed">
-                                <li>Coordinated data workflows across IT, marketing, and operations departments.</li>
-                                <li>Supported digital marketing analytics and campaign performance tracking.</li>
+                                <li>Aligned data handoffs across IT, operations, and digital marketing teams.</li>
+                                <li>Tracked campaign telemetry and reporting accuracy.</li>
                             </ul>
                         </div>
                     </div>
@@ -628,9 +638,8 @@
                                 <span class="text-sm font-semibold text-slate-400">PhoenixiTek | United States (Remote)</span>
                             </div>
                             <ul class="space-y-2 text-slate-300 text-sm list-disc list-inside leading-relaxed">
-                                <li>Managed and analyzed digital datasets using Python and SQL for a US-based technology company.</li>
-                                <li>Maintained data accuracy and reliability across client projects in a fully remote environment.</li>
-                                <li>Supported online marketing campaigns through data-driven performance analysis.</li>
+                                <li>Processed and audited US digital datasets remotely with Python and SQL.</li>
+                                <li>Evaluated marketing performance metrics to guide acquisition efforts.</li>
                             </ul>
                         </div>
                     </div>
@@ -647,8 +656,8 @@
                                 <span class="text-sm font-semibold text-slate-400">Denning Law School | Karachi, Pakistan</span>
                             </div>
                             <ul class="space-y-2 text-slate-300 text-sm list-disc list-inside leading-relaxed">
-                                <li>Maintained administrative data records and prepared operational reports for senior management.</li>
-                                <li>Won 1st Place Ad-Wars Competition for solo analytical marketing campaign.</li>
+                                <li>Organized institutional records and management summary reports.</li>
+                                <li>Earned 1st Place in the Ad-Wars analytical marketing competition.</li>
                             </ul>
                         </div>
                     </div>
@@ -662,8 +671,8 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
                 <div class="text-center max-w-3xl mx-auto mb-12 space-y-2">
-                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest">Technical Competencies</h2>
-                    <p class="text-3xl sm:text-4xl font-extrabold text-white">Skills &amp; PhD Research Toolkit</p>
+                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest font-mono">// CAPABILITY STACK</h2>
+                    <p class="text-3xl sm:text-4xl font-extrabold text-white">Skills &amp; Research Toolkit</p>
                     <div class="w-12 h-1 bg-cyanAccent mx-auto rounded-full mt-2"></div>
                 </div>
 
@@ -702,7 +711,7 @@
                         <div class="space-y-3">
                             <div>
                                 <div class="flex justify-between text-xs font-mono mb-1">
-                                    <span class="text-slate-300">Supervised &amp; Unsupervised ML</span>
+                                    <span class="text-slate-300">Classical &amp; Ensemble ML</span>
                                     <span class="text-cyanAccent font-bold">Advanced</span>
                                 </div>
                                 <div class="w-full h-1.5 bg-navy-950 rounded-full overflow-hidden">
@@ -712,8 +721,8 @@
 
                             <div>
                                 <div class="flex justify-between text-xs font-mono mb-1">
-                                    <span class="text-slate-300">XAI Frameworks (SHAP / LIME)</span>
-                                    <span class="text-cyanAccent font-bold">Research Focus</span>
+                                    <span class="text-slate-300">XAI (SHAP / LIME)</span>
+                                    <span class="text-cyanAccent font-bold">Research</span>
                                 </div>
                                 <div class="w-full h-1.5 bg-navy-950 rounded-full overflow-hidden">
                                     <div class="w-[88%] h-full bg-gradient-to-r from-cyanAccent to-sky-400 rounded-full"></div>
@@ -727,7 +736,6 @@
                             <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Random Forest</span>
                             <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">SVM</span>
                             <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">SMOTE</span>
-                            <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">GridSearchCV</span>
                             <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Label Noise</span>
                         </div>
                     </div>
@@ -745,7 +753,7 @@
                         <div class="space-y-3">
                             <div>
                                 <div class="flex justify-between text-xs font-mono mb-1">
-                                    <span class="text-slate-300">Neural Network Architectures</span>
+                                    <span class="text-slate-300">Neural Networks</span>
                                     <span class="text-violetAccent font-bold">Proficient</span>
                                 </div>
                                 <div class="w-full h-1.5 bg-navy-950 rounded-full overflow-hidden">
@@ -755,7 +763,7 @@
 
                             <div>
                                 <div class="flex justify-between text-xs font-mono mb-1">
-                                    <span class="text-slate-300">Anomaly &amp; Outlier Detection</span>
+                                    <span class="text-slate-300">Anomaly Detection</span>
                                     <span class="text-violetAccent font-bold">High Focus</span>
                                 </div>
                                 <div class="w-full h-1.5 bg-navy-950 rounded-full overflow-hidden">
@@ -768,8 +776,7 @@
                             <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">TensorFlow</span>
                             <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Keras</span>
                             <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">MLP / ANN</span>
-                            <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Pattern Recognition</span>
-                            <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Model Evaluation</span>
+                            <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Outlier Models</span>
                         </div>
                     </div>
 
@@ -786,7 +793,7 @@
                         <div class="space-y-3">
                             <div>
                                 <div class="flex justify-between text-xs font-mono mb-1">
-                                    <span class="text-slate-300">Data Pipelines &amp; Mining</span>
+                                    <span class="text-slate-300">ETL &amp; Data Wrangling</span>
                                     <span class="text-emeraldAccent font-bold">Advanced</span>
                                 </div>
                                 <div class="w-full h-1.5 bg-navy-950 rounded-full overflow-hidden">
@@ -796,7 +803,7 @@
 
                             <div>
                                 <div class="flex justify-between text-xs font-mono mb-1">
-                                    <span class="text-slate-300">BI &amp; Executive Dashboards</span>
+                                    <span class="text-slate-300">BI Dashboards</span>
                                     <span class="text-emeraldAccent font-bold">Expert</span>
                                 </div>
                                 <div class="w-full h-1.5 bg-navy-950 rounded-full overflow-hidden">
@@ -806,12 +813,10 @@
                         </div>
 
                         <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800/60 text-[11px] font-mono">
-                            <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Python</span>
-                            <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">SQL</span>
                             <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Pandas / NumPy</span>
                             <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Power BI</span>
                             <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Tableau</span>
-                            <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">ETL Pipelines</span>
+                            <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">ETL</span>
                         </div>
                     </div>
 
@@ -828,7 +833,7 @@
                         <div class="space-y-3">
                             <div>
                                 <div class="flex justify-between text-xs font-mono mb-1">
-                                    <span class="text-slate-300">Intrusion Detection Concepts</span>
+                                    <span class="text-slate-300">Intrusion Detection</span>
                                     <span class="text-rose-400 font-bold">Proficient</span>
                                 </div>
                                 <div class="w-full h-1.5 bg-navy-950 rounded-full overflow-hidden">
@@ -838,7 +843,7 @@
 
                             <div>
                                 <div class="flex justify-between text-xs font-mono mb-1">
-                                    <span class="text-slate-300">Ethical Hacking Fundamentals</span>
+                                    <span class="text-slate-300">Ethical Hacking</span>
                                     <span class="text-rose-400 font-bold">Certified</span>
                                 </div>
                                 <div class="w-full h-1.5 bg-navy-950 rounded-full overflow-hidden">
@@ -848,11 +853,10 @@
                         </div>
 
                         <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800/60 text-[11px] font-mono">
-                            <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Security Analytics</span>
-                            <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">ADBI Certified</span>
+                            <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">ADBI Cyber</span>
                             <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">PFTP Hacking</span>
+                            <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Threat Analytics</span>
                             <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Data Privacy</span>
-                            <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Threat Detection</span>
                         </div>
                     </div>
 
@@ -887,7 +891,7 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
                 <div class="text-center max-w-3xl mx-auto mb-12 space-y-2">
-                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest">Recognitions &amp; Training</h2>
+                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest font-mono">// CREDENTIALS &amp; FORUMS</h2>
                     <p class="text-3xl sm:text-4xl font-extrabold text-white">Certifications &amp; Global Forums</p>
                     <div class="w-12 h-1 bg-cyanAccent mx-auto rounded-full mt-2"></div>
                 </div>
@@ -1154,7 +1158,7 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
                 <div class="text-center max-w-3xl mx-auto mb-16 space-y-2">
-                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest">PhD Opportunities &amp; Research Inquiries</h2>
+                    <h2 class="text-xs font-bold text-cyanAccent uppercase tracking-widest font-mono">// DIRECT UPLINK</h2>
                     <p class="text-3xl sm:text-4xl font-extrabold text-white">Get In Touch</p>
                     <div class="w-12 h-1 bg-cyanAccent mx-auto rounded-full mt-2"></div>
                 </div>
@@ -1162,7 +1166,7 @@
                 <div class="max-w-4xl mx-auto space-y-8">
                     
                     <p class="text-center text-slate-300 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
-                        I am actively seeking <strong class="text-white">fully funded PhD opportunities</strong> and research collaborations across Machine Learning, Cybersecurity, Explainable AI, and Anomaly Detection. Reach out directly via email or phone.
+                        Open to <strong class="text-white">fully funded PhD supervision</strong> and research collaborations in explainable ML, anomaly detection, and cybersecurity analytics.
                     </p>
 
                     <!-- Direct Contact Grid -->
@@ -1204,7 +1208,7 @@
                             <div>
                                 <p class="text-xs text-slate-400 font-mono">Academic Mobility</p>
                                 <p class="text-base font-bold text-white mt-0.5">Open to Global Relocation</p>
-                                <p class="text-[11px] text-slate-400 mt-0.5">Seeking fully funded PhD positions worldwide</p>
+                                <p class="text-[11px] text-slate-400 mt-0.5">Available for international PhD programs</p>
                             </div>
                         </div>
 
@@ -1274,6 +1278,32 @@
                 });
             });
         }
+
+        const skillFilterBtns = document.querySelectorAll('.skill-filter-btn');
+        const skillCards = document.querySelectorAll('.skill-card');
+
+        skillFilterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const selectedCat = btn.getAttribute('data-category');
+
+                skillFilterBtns.forEach(b => {
+                    b.classList.remove('bg-cyanAccent', 'text-navy-950', 'shadow-lg', 'shadow-cyanAccent/20');
+                    b.classList.add('bg-navy-800/80', 'border', 'border-slate-700', 'text-slate-300');
+                });
+
+                btn.classList.remove('bg-navy-800/80', 'border', 'border-slate-700', 'text-slate-300');
+                btn.classList.add('bg-cyanAccent', 'text-navy-950', 'shadow-lg', 'shadow-cyanAccent/20');
+
+                skillCards.forEach(card => {
+                    const cardCat = card.getAttribute('data-category');
+                    if (selectedCat === 'all' || cardCat === selectedCat) {
+                        card.classList.remove('hidden');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            });
+        });
 
         const certFilterBtns = document.querySelectorAll('.cert-filter-btn');
         const certCards = document.querySelectorAll('.cert-card');
