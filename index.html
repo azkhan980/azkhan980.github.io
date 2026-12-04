@@ -362,57 +362,63 @@
 
                 <div class="grid md:grid-cols-2 gap-8">
                     
-                    <!-- Paper 1 (In Progress / Pre-print) -->
+                    <!-- Paper 1: Published Article -->
+                    <div class="p-7 rounded-2xl glass-card space-y-5 border-l-4 border-l-emeraldAccent flex flex-col justify-between">
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="px-2.5 py-1 rounded-full bg-emeraldAccent/10 border border-emeraldAccent/30 text-emeraldAccent text-xs font-mono font-bold">
+                                    <i class="fa-solid fa-circle-check"></i> Published Paper
+                                </span>
+                                <span class="text-xs font-mono text-slate-400">Peer-Reviewed Journal</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white leading-snug">
+                                Security and Privacy Enhancement in Multi-Cloud Systems Through Intelligent Computing Approaches
+                            </h3>
+                            <p class="text-xs font-mono text-emeraldAccent">
+                                <strong>Journal:</strong> Journal of Magnetism and Its Applications
+                            </p>
+                            <p class="text-sm text-slate-300 leading-relaxed">
+                                Explores advanced intelligent computing architectures and machine learning mechanisms to bolster data security, threat detection, and privacy frameworks across distributed multi-cloud environments.
+                            </p>
+                        </div>
+                        <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-800">
+                            <div class="flex flex-wrap gap-1.5 text-[11px] font-mono">
+                                <span class="px-2 py-0.5 rounded bg-navy-900 border border-slate-700 text-slate-300">Multi-Cloud</span>
+                                <span class="px-2 py-0.5 rounded bg-navy-900 border border-slate-700 text-slate-300">Intelligent Computing</span>
+                                <span class="px-2 py-0.5 rounded bg-navy-900 border border-slate-700 text-slate-300">Privacy &amp; Security</span>
+                            </div>
+                            <span class="text-xs font-mono text-emeraldAccent font-semibold">
+                                <i class="fa-solid fa-book-bookmark mr-1"></i> Published Article
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Paper 2: Open-Source / Pre-print -->
                     <div class="p-7 rounded-2xl glass-card space-y-5 border-l-4 border-l-cyanAccent flex flex-col justify-between">
                         <div class="space-y-3">
                             <div class="flex items-center justify-between gap-2">
                                 <span class="px-2.5 py-1 rounded-full bg-cyanAccent/10 border border-cyanAccent/30 text-cyanAccent text-xs font-mono font-bold">
-                                    <i class="fa-solid fa-clock animate-pulse"></i> In Preparation / Pre-print
+                                    <i class="fa-solid fa-code-branch"></i> Open-Source Pre-print
                                 </span>
-                                <span class="text-xs font-mono text-slate-400">Target: IEEE / Springer</span>
+                                <span class="text-xs font-mono text-slate-400">Independent Research</span>
                             </div>
                             <h3 class="text-xl font-bold text-white leading-snug">
-                                Mitigation of Instance-Dependent Label Noise in Banking Datasets Using Robust Ensemble Learning
+                                Robust Machine Learning Under Instance-Dependent Label Noise in Imbalanced Datasets
                             </h3>
-                            <p class="text-xs font-mono text-cyanAccent">Azeem Ahmed Khan, et al.</p>
+                            <p class="text-xs font-mono text-cyanAccent">Azeem Ahmed Khan</p>
                             <p class="text-sm text-slate-300 leading-relaxed">
-                                Extending MSc dissertation findings into a formal journal manuscript. Investigating how noise filtering combined with SHAP feature attributions improves classifier robustness under imbalanced financial transaction data.
+                                An independent open-source research initiative evaluating noise-filtering algorithms, SMOTE class balancing, and SHAP interpretability to mitigate instance-dependent label noise in real-world ML benchmarks.
                             </p>
                         </div>
                         <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-800">
                             <div class="flex flex-wrap gap-1.5 text-[11px] font-mono">
                                 <span class="px-2 py-0.5 rounded bg-navy-900 border border-slate-700 text-slate-300">Label Noise</span>
                                 <span class="px-2 py-0.5 rounded bg-navy-900 border border-slate-700 text-slate-300">XAI</span>
-                                <span class="px-2 py-0.5 rounded bg-navy-900 border border-slate-700 text-slate-300">Banking ML</span>
+                                <span class="px-2 py-0.5 rounded bg-navy-900 border border-slate-700 text-slate-300">Open Source</span>
                             </div>
-                            <span class="text-xs font-mono text-emeraldAccent font-semibold"><i class="fa-solid fa-file-lines mr-1"></i> Pre-print Draft</span>
-                        </div>
-                    </div>
-
-                    <!-- Paper 2 (Under Review / Working Paper) -->
-                    <div class="p-7 rounded-2xl glass-card space-y-5 border-l-4 border-l-violetAccent flex flex-col justify-between">
-                        <div class="space-y-3">
-                            <div class="flex items-center justify-between gap-2">
-                                <span class="px-2.5 py-1 rounded-full bg-violetAccent/10 border border-violetAccent/30 text-violetAccent text-xs font-mono font-bold">
-                                    <i class="fa-solid fa-spinner fa-spin"></i> Working Paper
-                                </span>
-                                <span class="text-xs font-mono text-slate-400">Target: CyberSec AI '26</span>
-                            </div>
-                            <h3 class="text-xl font-bold text-white leading-snug">
-                                Anomaly Detection in Network Intrusion Telemetry: A Comparative Study of Tree-Based Ensembles &amp; Neural Nets
-                            </h3>
-                            <p class="text-xs font-mono text-violetAccent">Azeem Ahmed Khan</p>
-                            <p class="text-sm text-slate-300 leading-relaxed">
-                                A comprehensive benchmark study evaluating XGBoost, Random Forests, and Multi-Layer Perceptrons on high-dimensional cybersecurity telemetry logs to detect zero-day anomalies and intrusion vectors.
-                            </p>
-                        </div>
-                        <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-800">
-                            <div class="flex flex-wrap gap-1.5 text-[11px] font-mono">
-                                <span class="px-2 py-0.5 rounded bg-navy-900 border border-slate-700 text-slate-300">Cybersecurity</span>
-                                <span class="px-2 py-0.5 rounded bg-navy-900 border border-slate-700 text-slate-300">Intrusion Detection</span>
-                                <span class="px-2 py-0.5 rounded bg-navy-900 border border-slate-700 text-slate-300">Anomaly Mining</span>
-                            </div>
-                            <span class="text-xs font-mono text-violetAccent font-semibold"><i class="fa-solid fa-code-commit mr-1"></i> Under Internal Review</span>
+                            <span class="text-xs font-mono text-cyanAccent font-semibold">
+                                <i class="fa-brands fa-github mr-1"></i> Benchmark Library
+                            </span>
                         </div>
                     </div>
 
