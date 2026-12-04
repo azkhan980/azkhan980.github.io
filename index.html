@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Azeem Ahmed Khan — MSc Data Science (UEL) and PhD aspirant focused on Machine Learning, Explainable AI (XAI), Cybersecurity, and Anomaly Detection.">
     <title>Azeem Ahmed Khan | Data Scientist &amp; PhD Researcher</title>
     <link rel="icon" type="image/png" href="logo.png">
     <link rel="apple-touch-icon" href="logo.png">
@@ -393,7 +394,7 @@
                         </div>
                     </div>
 
-                    <!-- Paper 2: Open-Source / Pre-print -->
+                    <!-- Paper 2: In Process Publication -->
                     <div class="p-7 rounded-2xl glass-card space-y-5 border-l-4 border-l-cyanAccent flex flex-col justify-between">
                         <div class="space-y-3">
                             <div class="flex items-center justify-between gap-2">
@@ -512,7 +513,7 @@
                             <div class="space-y-2.5 border-t border-slate-800 pt-4">
                                 <p class="text-xs font-mono font-bold text-emeraldAccent uppercase">Core Focus &amp; Foundation:</p>
                                 <p class="text-xs text-slate-300 leading-relaxed">
-                                    Level 3 International Foundation Diploma for Higher Education Studies covering academic research, mathematical methods, and Research skills.
+                                    Level 3 International Foundation Diploma for Higher Education Studies covering academic research, mathematical methods, and research skills.
                                 </p>
                                 <div class="flex flex-wrap gap-1.5 pt-1">
                                     <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-[11px] font-mono text-slate-300">Academic Research &amp; Study Skills</span>
@@ -904,7 +905,7 @@
                         <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800/60 text-[11px] font-mono">
                             <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Security Analytics</span>
                             <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">ADBI Certified</span>
-                            <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">PFTP Hacking</span>
+                            <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Ethical Hacking (PFTP)</span>
                             <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Data Privacy</span>
                             <span class="px-2.5 py-1 rounded-md bg-navy-900 border border-slate-700/80 text-slate-300">Threat Detection</span>
                         </div>
@@ -951,13 +952,13 @@
                     <button type="button" class="cert-filter-btn px-4 py-2 rounded-xl text-xs font-mono font-bold bg-cyanAccent text-navy-950 shadow-lg shadow-cyanAccent/20 transition-all" data-cert-category="all">
                         All Certifications (13)
                     </button>
-                    <button type="button" class="cert-filter-btn px-4 py-2 rounded-xl text-xs font-mono font-bold bg-navy-800/80 border border-slate-700 text-slate-300 hover:text-white hover:border-cyanAccent transition-all" data-cert-category="ai-data">
+                    <button type="button" class="cert-filter-btn px-4 py-2 rounded-xl text-xs font-mono font-bold bg-navy-800 border border-slate-700 text-slate-300 hover:text-white hover:border-cyanAccent transition-all" data-cert-category="ai-data">
                         AI, ML &amp; Data
                     </button>
-                    <button type="button" class="cert-filter-btn px-4 py-2 rounded-xl text-xs font-mono font-bold bg-navy-800/80 border border-slate-700 text-slate-300 hover:text-white hover:border-cyanAccent transition-all" data-cert-category="cyber-tech">
+                    <button type="button" class="cert-filter-btn px-4 py-2 rounded-xl text-xs font-mono font-bold bg-navy-800 border border-slate-700 text-slate-300 hover:text-white hover:border-cyanAccent transition-all" data-cert-category="cyber-tech">
                         Cybersecurity &amp; Tech
                     </button>
-                    <button type="button" class="cert-filter-btn px-4 py-2 rounded-xl text-xs font-mono font-bold bg-navy-800/80 border border-slate-700 text-slate-300 hover:text-white hover:border-cyanAccent transition-all" data-cert-category="business-it">
+                    <button type="button" class="cert-filter-btn px-4 py-2 rounded-xl text-xs font-mono font-bold bg-navy-800 border border-slate-700 text-slate-300 hover:text-white hover:border-cyanAccent transition-all" data-cert-category="business-it">
                         Business, ERP &amp; Digital
                     </button>
                 </div>
@@ -1316,12 +1317,12 @@
                 const selectedCat = btn.getAttribute('data-cert-category');
 
                 certFilterBtns.forEach(b => {
-                    b.classList.remove('bg-cyanAccent', 'text-navy-950', 'shadow-lg', 'shadow-cyanAccent/20');
-                    b.classList.add('bg-navy-800/80', 'border', 'border-slate-700', 'text-slate-300');
+                    b.classList.remove('bg-cyanAccent', 'text-navy-950', 'shadow-lg');
+                    b.classList.add('bg-navy-800', 'border', 'border-slate-700', 'text-slate-300');
                 });
 
-                btn.classList.remove('bg-navy-800/80', 'border', 'border-slate-700', 'text-slate-300');
-                btn.classList.add('bg-cyanAccent', 'text-navy-950', 'shadow-lg', 'shadow-cyanAccent/20');
+                btn.classList.remove('bg-navy-800', 'border', 'border-slate-700', 'text-slate-300');
+                btn.classList.add('bg-cyanAccent', 'text-navy-950', 'shadow-lg');
 
                 certCards.forEach(card => {
                     const cardCat = card.getAttribute('data-cert-category');
