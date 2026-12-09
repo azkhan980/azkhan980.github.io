@@ -18,8 +18,15 @@
     <style>
         .text-justify { hyphens: auto; -webkit-hyphens: auto; }
 
-        .no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
-        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .cert-marquee { overflow: hidden; padding: 0.5rem 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); }
+        .cert-track { display: flex; width: max-content; animation: cert-scroll 55s linear infinite; }
+        .cert-marquee:hover .cert-track { animation-play-state: paused; }
+        .cert-card { flex: 0 0 17rem; width: 17rem; height: 9rem; margin-right: 1rem; }
+        @keyframes cert-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+        @media (prefers-reduced-motion: reduce) {
+            .cert-marquee { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+            .cert-track { animation: none; }
+        }
 
         body {
             font-family: 'Inter', sans-serif;
@@ -990,21 +997,14 @@
                 </div>
 
                 <!-- CERTIFICATIONS: HORIZONTAL SCROLL CARDS -->
-                <div class="flex items-center justify-between gap-4 mb-5">
-                    <p class="text-xs font-mono text-slate-400">13 certificates | slides automatically, hover to pause</p>
-                    <div class="flex gap-2">
-                        <button type="button" id="cert-prev" aria-label="Previous certificates" class="w-10 h-10 rounded-xl bg-navy-800 border border-slate-700 text-slate-300 hover:text-white hover:border-cyanAccent transition-all flex items-center justify-center">
-                            <i class="fa-solid fa-chevron-left text-sm"></i>
-                        </button>
-                        <button type="button" id="cert-next" aria-label="Next certificates" class="w-10 h-10 rounded-xl bg-navy-800 border border-slate-700 text-slate-300 hover:text-white hover:border-cyanAccent transition-all flex items-center justify-center">
-                            <i class="fa-solid fa-chevron-right text-sm"></i>
-                        </button>
-                    </div>
+                <div class="flex items-center justify-center gap-4 mb-6">
+                    <p class="text-xs font-mono text-slate-400">13 certificates | hover to pause</p>
                 </div>
 
-                <div id="cert-scroller" class="no-scrollbar flex gap-4 overflow-x-auto snap-x snap-mandatory pb-2 scroll-smooth">
+                <div id="cert-marquee" class="cert-marquee">
+                <div id="cert-track" class="cert-track">
 
-                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col gap-3">
+                    <div class="cert-card p-4 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
                             <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-certificate text-cyanAccent text-lg"></i>
@@ -1017,7 +1017,7 @@
                         </div>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col gap-3">
+                    <div class="cert-card p-4 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
                             <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-brands fa-python text-cyanAccent text-lg"></i>
@@ -1030,7 +1030,7 @@
                         </div>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col gap-3">
+                    <div class="cert-card p-4 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
                             <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-brain text-cyanAccent text-lg"></i>
@@ -1043,7 +1043,7 @@
                         </div>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-violetAccent flex flex-col gap-3">
+                    <div class="cert-card p-4 rounded-2xl glass-card border-t-4 border-t-violetAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
                             <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-robot text-violetAccent text-lg"></i>
@@ -1056,7 +1056,7 @@
                         </div>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-emeraldAccent flex flex-col gap-3">
+                    <div class="cert-card p-4 rounded-2xl glass-card border-t-4 border-t-emeraldAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
                             <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-chart-line text-emeraldAccent text-lg"></i>
@@ -1069,7 +1069,7 @@
                         </div>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-amber-400 flex flex-col gap-3">
+                    <div class="cert-card p-4 rounded-2xl glass-card border-t-4 border-t-amber-400 flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
                             <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-plane text-amber-400 text-lg"></i>
@@ -1082,7 +1082,7 @@
                         </div>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-rose-400 flex flex-col gap-3">
+                    <div class="cert-card p-4 rounded-2xl glass-card border-t-4 border-t-rose-400 flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
                             <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-user-ninja text-rose-400 text-lg"></i>
@@ -1095,7 +1095,7 @@
                         </div>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-violetAccent flex flex-col gap-3">
+                    <div class="cert-card p-4 rounded-2xl glass-card border-t-4 border-t-violetAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
                             <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-shield-halved text-violetAccent text-lg"></i>
@@ -1108,7 +1108,7 @@
                         </div>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-sky-400 flex flex-col gap-3">
+                    <div class="cert-card p-4 rounded-2xl glass-card border-t-4 border-t-sky-400 flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
                             <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-laptop-code text-sky-400 text-lg"></i>
@@ -1121,7 +1121,7 @@
                         </div>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-amber-400 flex flex-col gap-3">
+                    <div class="cert-card p-4 rounded-2xl glass-card border-t-4 border-t-amber-400 flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
                             <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-cubes text-amber-400 text-lg"></i>
@@ -1134,7 +1134,7 @@
                         </div>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-emeraldAccent flex flex-col gap-3">
+                    <div class="cert-card p-4 rounded-2xl glass-card border-t-4 border-t-emeraldAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
                             <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-calculator text-emeraldAccent text-lg"></i>
@@ -1147,7 +1147,7 @@
                         </div>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col gap-3">
+                    <div class="cert-card p-4 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
                             <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-bullhorn text-cyanAccent text-lg"></i>
@@ -1160,7 +1160,7 @@
                         </div>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-violetAccent flex flex-col gap-3">
+                    <div class="cert-card p-4 rounded-2xl glass-card border-t-4 border-t-violetAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
                             <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-microchip text-violetAccent text-lg"></i>
@@ -1173,6 +1173,7 @@
                         </div>
                     </div>
 
+                </div>
                 </div>
 
                 <!-- GLOBAL CONFERENCES, HONORS & SUMMARY -->
@@ -1369,54 +1370,14 @@
             });
         }
 
-        const certScroller = document.getElementById('cert-scroller');
-        const certPrev = document.getElementById('cert-prev');
-        const certNext = document.getElementById('cert-next');
-
-        if (certScroller && certPrev && certNext) {
-            const cards = Array.from(certScroller.querySelectorAll('.cert-card'));
-            let index = 0;
-            let paused = false;
-            let timer = null;
-
-            const goTo = (i) => {
-                index = (i + cards.length) % cards.length;
-                certScroller.scrollTo({ left: cards[index].offsetLeft - cards[0].offsetLeft, behavior: 'smooth' });
-            };
-            const atEnd = () => certScroller.scrollLeft + certScroller.clientWidth >= certScroller.scrollWidth - 4;
-            const next = () => { atEnd() ? goTo(0) : goTo(index + 1); };
-            const prev = () => { goTo(index === 0 ? cards.length - 1 : index - 1); };
-
-            // keep index in step when the user scrolls by hand
-            let settle;
-            certScroller.addEventListener('scroll', () => {
-                clearTimeout(settle);
-                settle = setTimeout(() => {
-                    const left = certScroller.scrollLeft + cards[0].offsetLeft;
-                    let best = 0, bestDist = Infinity;
-                    cards.forEach((c, i) => { const d = Math.abs(c.offsetLeft - left); if (d < bestDist) { best = i; bestDist = d; } });
-                    index = best;
-                }, 120);
-            }, { passive: true });
-
-            certNext.addEventListener('click', next);
-            certPrev.addEventListener('click', prev);
-
-            const start = () => {
-                if (timer || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-                timer = setInterval(() => { if (!paused) next(); }, 3000);
-            };
-            const pause = () => { paused = true; };
-            const resume = () => { paused = false; };
-
-            ['mouseenter', 'focusin', 'touchstart'].forEach(ev => certScroller.addEventListener(ev, pause, { passive: true }));
-            ['mouseleave', 'focusout'].forEach(ev => certScroller.addEventListener(ev, resume));
-            certScroller.addEventListener('touchend', () => setTimeout(resume, 4000), { passive: true });
-            [certPrev, certNext].forEach(btn => {
-                btn.addEventListener('mouseenter', pause);
-                btn.addEventListener('mouseleave', resume);
+        const certTrack = document.getElementById('cert-track');
+        if (certTrack) {
+            // duplicate the cards once so the loop is seamless
+            Array.from(certTrack.children).forEach(card => {
+                const copy = card.cloneNode(true);
+                copy.setAttribute('aria-hidden', 'true');
+                certTrack.appendChild(copy);
             });
-            start();
         }
     </script>
 </body>
