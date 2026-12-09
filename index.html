@@ -22,6 +22,8 @@
         .cert-track { display: flex; width: max-content; animation: cert-scroll 55s linear infinite; }
         .cert-marquee:hover .cert-track { animation-play-state: paused; }
         .cert-card { position: relative; overflow: hidden; flex: 0 0 17rem; width: 17rem; height: 9rem; margin-right: 1rem; }
+        .edge-card { position: relative; overflow: hidden; }
+        .edge-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #0ea5e9, #8b5cf6); }
         .cert-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #0ea5e9, #8b5cf6); }
         @keyframes cert-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
         @media (prefers-reduced-motion: reduce) {
@@ -1178,69 +1180,55 @@
                 </div>
 
                 <!-- GLOBAL CONFERENCES, HONORS & SUMMARY -->
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10 items-stretch">
-                <div class="p-6 rounded-2xl glass-card space-y-4 border-l-4 border-l-cyanAccent">
-                    <div class="flex items-center justify-between gap-2">
-                        <h4 class="text-lg font-bold text-white flex items-center gap-2">
-                            <i class="fa-solid fa-earth-americas text-cyanAccent"></i> Global Conferences
-                        </h4>
-                        <span class="text-[10px] font-mono text-slate-400 shrink-0 whitespace-nowrap">4 Forums</span>
-                    </div>
-                    <ul class="space-y-3 text-xs text-slate-300">
-                        <li class="flex items-center justify-between gap-2 border-b border-slate-800 pb-2">
-                            <span>Best Diplomats Conference</span>
-                            <span class="font-mono text-cyanAccent shrink-0">UAE (2025)</span>
-                        </li>
-                        <li class="flex items-center justify-between gap-2 border-b border-slate-800 pb-2">
-                            <span>Global Diplomatic Forum</span>
-                            <span class="font-mono text-cyanAccent shrink-0">Brussels (2024)</span>
-                        </li>
-                        <li class="flex items-center justify-between gap-2 border-b border-slate-800 pb-2">
-                            <span>ITCN Asia Tech Expo</span>
-                            <span class="font-mono text-cyanAccent shrink-0">Karachi (2023)</span>
-                        </li>
-                        <li class="flex items-center justify-between gap-2">
-                            <span>DENMUN (Model United Nations)</span>
-                            <span class="font-mono text-cyanAccent shrink-0">Karachi (2021)</span>
-                        </li>
-                    </ul>
-                </div>
+                <div class="grid md:grid-cols-2 gap-6 mt-10 items-stretch">
 
-                <div class="p-6 rounded-2xl glass-card space-y-2 border-l-4 border-l-amber-400">
-                    <h4 class="text-base font-bold text-white flex items-center gap-2">
-                        <i class="fa-solid fa-trophy text-amber-400"></i> Ad-Wars 1st Place Winner
-                    </h4>
-                    <p class="text-xs text-slate-400 leading-relaxed text-justify">
-                        Won 1st place in solo analytical marketing campaign competition organized by Denning International Foundation.
-                    </p>
-                </div>
+                    <div class="edge-card p-6 rounded-2xl glass-card space-y-4">
+                        <div class="flex items-center justify-between gap-2">
+                            <h4 class="text-lg font-bold text-white flex items-center gap-3">
+                                <span class="w-9 h-9 rounded-lg bg-gradient-to-tr from-cyanAccent to-violetAccent flex items-center justify-center shrink-0 shadow-md shadow-cyanAccent/20"><i class="fa-solid fa-earth-americas text-white text-base"></i></span>
+                                Global Conferences
+                            </h4>
+                            <span class="text-[10px] font-mono text-slate-400 shrink-0 whitespace-nowrap">4 Forums</span>
+                        </div>
+                        <ul class="space-y-3 text-xs text-slate-300">
+                            <li class="flex items-center justify-between gap-2 border-b border-slate-800 pb-2">
+                                <span>Best Diplomats Conference</span>
+                                <span class="font-mono text-cyanAccent shrink-0">UAE (2025)</span>
+                            </li>
+                            <li class="flex items-center justify-between gap-2 border-b border-slate-800 pb-2">
+                                <span>Global Diplomatic Forum</span>
+                                <span class="font-mono text-cyanAccent shrink-0">Brussels (2024)</span>
+                            </li>
+                            <li class="flex items-center justify-between gap-2 border-b border-slate-800 pb-2">
+                                <span>ITCN Asia Tech Expo</span>
+                                <span class="font-mono text-cyanAccent shrink-0">Karachi (2023)</span>
+                            </li>
+                            <li class="flex items-center justify-between gap-2">
+                                <span>DENMUN (Model United Nations)</span>
+                                <span class="font-mono text-cyanAccent shrink-0">Karachi (2021)</span>
+                            </li>
+                        </ul>
+                    </div>
 
-                <!-- BALANCING SNAPSHOT CARD FOR WIDE SCREENS -->
-                <div class="p-6 rounded-2xl glass-card space-y-4 border-l-4 border-l-emeraldAccent">
-                    <div class="flex items-center justify-between gap-2">
-                        <h4 class="text-base font-bold text-white flex items-center gap-2">
-                            <i class="fa-solid fa-award text-emeraldAccent"></i> Credential Summary
-                        </h4>
-                        <span class="text-[10px] font-mono text-emeraldAccent shrink-0 whitespace-nowrap">Verified CV</span>
+                    <div class="edge-card p-6 rounded-2xl glass-card flex flex-col justify-between gap-5">
+                        <div class="space-y-4">
+                            <h4 class="text-lg font-bold text-white flex items-center gap-3">
+                                <span class="w-9 h-9 rounded-lg bg-gradient-to-tr from-cyanAccent to-violetAccent flex items-center justify-center shrink-0 shadow-md shadow-cyanAccent/20"><i class="fa-solid fa-trophy text-white text-base"></i></span>
+                                Honours &amp; CV
+                            </h4>
+                            <div class="flex items-center justify-between gap-3 text-xs text-slate-300 border-b border-slate-800 pb-2">
+                                <span>Ad-Wars Competition (Denning International Foundation)</span>
+                                <span class="font-mono text-cyanAccent shrink-0">1st Place</span>
+                            </div>
+                            <p class="text-xs text-slate-400 leading-relaxed">
+                                Solo analytical marketing campaign competition.
+                            </p>
+                        </div>
+                        <a href="AZEEM AHMED KHAN - CV.pdf" download class="w-full py-2.5 px-4 rounded-xl bg-navy-950/90 hover:bg-navy-800 border border-slate-700 text-xs font-mono font-bold text-slate-200 hover:text-cyanAccent transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-file-pdf text-cyanAccent"></i> Full CV &amp; Credentials
+                        </a>
                     </div>
-                    <div class="grid grid-cols-3 gap-2.5 text-center font-mono">
-                        <div class="p-3 rounded-xl bg-navy-950/80 border border-slate-800">
-                            <p class="text-base font-extrabold text-cyanAccent">13</p>
-                            <p class="text-[10px] text-slate-400 mt-0.5">Certs</p>
-                        </div>
-                        <div class="p-3 rounded-xl bg-navy-950/80 border border-slate-800">
-                            <p class="text-base font-extrabold text-violetAccent">4</p>
-                            <p class="text-[10px] text-slate-400 mt-0.5">Forums</p>
-                        </div>
-                        <div class="p-3 rounded-xl bg-navy-950/80 border border-slate-800">
-                            <p class="text-base font-extrabold text-amber-400">1st</p>
-                            <p class="text-[10px] text-slate-400 mt-0.5">Ad-Wars</p>
-                        </div>
-                    </div>
-                    <a href="AZEEM AHMED KHAN - CV.pdf" download class="w-full py-2.5 px-4 rounded-xl bg-navy-950/90 hover:bg-navy-800 border border-slate-700 text-xs font-mono font-bold text-slate-200 hover:text-cyanAccent transition-all flex items-center justify-center gap-2">
-                        <i class="fa-solid fa-file-pdf text-cyanAccent"></i> Full CV &amp; Credentials
-                    </a>
-                </div>
+
                 </div>
             </div>
         </section>
