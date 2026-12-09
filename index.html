@@ -18,6 +18,9 @@
     <style>
         .text-justify { hyphens: auto; -webkit-hyphens: auto; }
 
+        .no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+
         body {
             font-family: 'Inter', sans-serif;
             background-color: #070a12;
@@ -988,7 +991,7 @@
 
                 <!-- CERTIFICATIONS: HORIZONTAL SCROLL CARDS -->
                 <div class="flex items-center justify-between gap-4 mb-5">
-                    <p class="text-xs font-mono text-slate-400">13 certificates | scroll or use the arrows</p>
+                    <p class="text-xs font-mono text-slate-400">13 certificates | slides automatically, hover to pause</p>
                     <div class="flex gap-2">
                         <button type="button" id="cert-prev" aria-label="Previous certificates" class="w-10 h-10 rounded-xl bg-navy-800 border border-slate-700 text-slate-300 hover:text-white hover:border-cyanAccent transition-all flex items-center justify-center">
                             <i class="fa-solid fa-chevron-left text-sm"></i>
@@ -999,188 +1002,175 @@
                     </div>
                 </div>
 
-                <div id="cert-scroller" class="flex gap-5 overflow-x-auto snap-x snap-mandatory pb-5 scroll-smooth">
+                <div id="cert-scroller" class="no-scrollbar flex gap-4 overflow-x-auto snap-x snap-mandatory pb-2 scroll-smooth">
 
-                    <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col justify-between min-h-[12rem]">
+                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
-                            <div class="w-11 h-11 rounded-xl bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
+                            <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-certificate text-cyanAccent text-lg"></i>
                             </div>
                             <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-navy-950/80 text-cyanAccent border border-slate-700 shrink-0">AI</span>
                         </div>
-                        <div class="mt-4">
+                        <div>
                             <h4 class="text-sm font-bold text-white leading-snug">Introduction to Artificial Intelligence</h4>
                             <p class="text-xs text-slate-400 mt-1">University of Helsinki</p>
                         </div>
-                        <p class="text-[10px] font-mono text-slate-500 mt-4">01 / 13</p>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col justify-between min-h-[12rem]">
+                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
-                            <div class="w-11 h-11 rounded-xl bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
+                            <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-brands fa-python text-cyanAccent text-lg"></i>
                             </div>
                             <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-navy-950/80 text-cyanAccent border border-slate-700 shrink-0">Python</span>
                         </div>
-                        <div class="mt-4">
+                        <div>
                             <h4 class="text-sm font-bold text-white leading-snug">Basics of Python</h4>
                             <p class="text-xs text-slate-400 mt-1">Cambridge International Qualifications, UK</p>
                         </div>
-                        <p class="text-[10px] font-mono text-slate-500 mt-4">02 / 13</p>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col justify-between min-h-[12rem]">
+                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
-                            <div class="w-11 h-11 rounded-xl bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
+                            <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-brain text-cyanAccent text-lg"></i>
                             </div>
                             <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-navy-950/80 text-cyanAccent border border-slate-700 shrink-0">ML</span>
                         </div>
-                        <div class="mt-4">
+                        <div>
                             <h4 class="text-sm font-bold text-white leading-snug">Machine Learning Algorithms</h4>
                             <p class="text-xs text-slate-400 mt-1">Cambridge International Qualifications, UK</p>
                         </div>
-                        <p class="text-[10px] font-mono text-slate-500 mt-4">03 / 13</p>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-violetAccent flex flex-col justify-between min-h-[12rem]">
+                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-violetAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
-                            <div class="w-11 h-11 rounded-xl bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
+                            <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-robot text-violetAccent text-lg"></i>
                             </div>
                             <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-navy-950/80 text-violetAccent border border-slate-700 shrink-0">Applied AI</span>
                         </div>
-                        <div class="mt-4">
+                        <div>
                             <h4 class="text-sm font-bold text-white leading-snug">AI For Business</h4>
                             <p class="text-xs text-slate-400 mt-1">PayPal - Anthropic</p>
                         </div>
-                        <p class="text-[10px] font-mono text-slate-500 mt-4">04 / 13</p>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-emeraldAccent flex flex-col justify-between min-h-[12rem]">
+                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-emeraldAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
-                            <div class="w-11 h-11 rounded-xl bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
+                            <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-chart-line text-emeraldAccent text-lg"></i>
                             </div>
                             <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-navy-950/80 text-emeraldAccent border border-slate-700 shrink-0">Analytics</span>
                         </div>
-                        <div class="mt-4">
+                        <div>
                             <h4 class="text-sm font-bold text-white leading-snug">Data Analytics</h4>
                             <p class="text-xs text-slate-400 mt-1">Deloitte - Australia</p>
                         </div>
-                        <p class="text-[10px] font-mono text-slate-500 mt-4">05 / 13</p>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-amber-400 flex flex-col justify-between min-h-[12rem]">
+                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-amber-400 flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
-                            <div class="w-11 h-11 rounded-xl bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
+                            <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-plane text-amber-400 text-lg"></i>
                             </div>
                             <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-navy-950/80 text-amber-400 border border-slate-700 shrink-0">Data Science</span>
                         </div>
-                        <div class="mt-4">
+                        <div>
                             <h4 class="text-sm font-bold text-white leading-snug">Data Science</h4>
                             <p class="text-xs text-slate-400 mt-1">British Airways</p>
                         </div>
-                        <p class="text-[10px] font-mono text-slate-500 mt-4">06 / 13</p>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-rose-400 flex flex-col justify-between min-h-[12rem]">
+                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-rose-400 flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
-                            <div class="w-11 h-11 rounded-xl bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
+                            <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-user-ninja text-rose-400 text-lg"></i>
                             </div>
                             <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-navy-950/80 text-rose-400 border border-slate-700 shrink-0">Security</span>
                         </div>
-                        <div class="mt-4">
+                        <div>
                             <h4 class="text-sm font-bold text-white leading-snug">Ethical Hacking</h4>
                             <p class="text-xs text-slate-400 mt-1">PFTP</p>
                         </div>
-                        <p class="text-[10px] font-mono text-slate-500 mt-4">07 / 13</p>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-violetAccent flex flex-col justify-between min-h-[12rem]">
+                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-violetAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
-                            <div class="w-11 h-11 rounded-xl bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
+                            <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-shield-halved text-violetAccent text-lg"></i>
                             </div>
                             <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-navy-950/80 text-violetAccent border border-slate-700 shrink-0">Cyber</span>
                         </div>
-                        <div class="mt-4">
+                        <div>
                             <h4 class="text-sm font-bold text-white leading-snug">Cybersecurity</h4>
                             <p class="text-xs text-slate-400 mt-1">Asian Development Bank Institute</p>
                         </div>
-                        <p class="text-[10px] font-mono text-slate-500 mt-4">08 / 13</p>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-sky-400 flex flex-col justify-between min-h-[12rem]">
+                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-sky-400 flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
-                            <div class="w-11 h-11 rounded-xl bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
+                            <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-laptop-code text-sky-400 text-lg"></i>
                             </div>
                             <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-navy-950/80 text-sky-400 border border-slate-700 shrink-0">Software</span>
                         </div>
-                        <div class="mt-4">
+                        <div>
                             <h4 class="text-sm font-bold text-white leading-snug">Technology Software Development</h4>
                             <p class="text-xs text-slate-400 mt-1">Citi Group</p>
                         </div>
-                        <p class="text-[10px] font-mono text-slate-500 mt-4">09 / 13</p>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-amber-400 flex flex-col justify-between min-h-[12rem]">
+                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-amber-400 flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
-                            <div class="w-11 h-11 rounded-xl bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
+                            <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-cubes text-amber-400 text-lg"></i>
                             </div>
                             <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-navy-950/80 text-amber-400 border border-slate-700 shrink-0">Blockchain</span>
                         </div>
-                        <div class="mt-4">
+                        <div>
                             <h4 class="text-sm font-bold text-white leading-snug">Blockchain and P2P Fundamentals</h4>
                             <p class="text-xs text-slate-400 mt-1">Binance - EBU Luxembourg</p>
                         </div>
-                        <p class="text-[10px] font-mono text-slate-500 mt-4">10 / 13</p>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-emeraldAccent flex flex-col justify-between min-h-[12rem]">
+                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-emeraldAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
-                            <div class="w-11 h-11 rounded-xl bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
+                            <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-calculator text-emeraldAccent text-lg"></i>
                             </div>
                             <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-navy-950/80 text-emeraldAccent border border-slate-700 shrink-0">ERP</span>
                         </div>
-                        <div class="mt-4">
+                        <div>
                             <h4 class="text-sm font-bold text-white leading-snug">Certified Accounting Software Professional (ERP)</h4>
                             <p class="text-xs text-slate-400 mt-1">NED University</p>
                         </div>
-                        <p class="text-[10px] font-mono text-slate-500 mt-4">11 / 13</p>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col justify-between min-h-[12rem]">
+                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
-                            <div class="w-11 h-11 rounded-xl bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
+                            <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-bullhorn text-cyanAccent text-lg"></i>
                             </div>
                             <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-navy-950/80 text-cyanAccent border border-slate-700 shrink-0">Digital</span>
                         </div>
-                        <div class="mt-4">
+                        <div>
                             <h4 class="text-sm font-bold text-white leading-snug">Foundations of Digital Marketing &amp; E-Commerce</h4>
                             <p class="text-xs text-slate-400 mt-1">Google</p>
                         </div>
-                        <p class="text-[10px] font-mono text-slate-500 mt-4">12 / 13</p>
                     </div>
 
-                    <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-violetAccent flex flex-col justify-between min-h-[12rem]">
+                    <div class="cert-card snap-start shrink-0 w-64 sm:w-72 p-4 rounded-2xl glass-card border-t-4 border-t-violetAccent flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
-                            <div class="w-11 h-11 rounded-xl bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
+                            <div class="w-9 h-9 rounded-lg bg-navy-950/80 border border-slate-800 flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-microchip text-violetAccent text-lg"></i>
                             </div>
                             <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-navy-950/80 text-violetAccent border border-slate-700 shrink-0">IT</span>
                         </div>
-                        <div class="mt-4">
+                        <div>
                             <h4 class="text-sm font-bold text-white leading-snug">Certificate in Information Technology</h4>
                             <p class="text-xs text-slate-400 mt-1">iACT - Habib University</p>
                         </div>
-                        <p class="text-[10px] font-mono text-slate-500 mt-4">13 / 13</p>
                     </div>
 
                 </div>
@@ -1384,9 +1374,49 @@
         const certNext = document.getElementById('cert-next');
 
         if (certScroller && certPrev && certNext) {
-            const step = () => Math.round(certScroller.clientWidth * 0.8);
-            certPrev.addEventListener('click', () => certScroller.scrollBy({ left: -step(), behavior: 'smooth' }));
-            certNext.addEventListener('click', () => certScroller.scrollBy({ left: step(), behavior: 'smooth' }));
+            const cards = Array.from(certScroller.querySelectorAll('.cert-card'));
+            let index = 0;
+            let paused = false;
+            let timer = null;
+
+            const goTo = (i) => {
+                index = (i + cards.length) % cards.length;
+                certScroller.scrollTo({ left: cards[index].offsetLeft - cards[0].offsetLeft, behavior: 'smooth' });
+            };
+            const atEnd = () => certScroller.scrollLeft + certScroller.clientWidth >= certScroller.scrollWidth - 4;
+            const next = () => { atEnd() ? goTo(0) : goTo(index + 1); };
+            const prev = () => { goTo(index === 0 ? cards.length - 1 : index - 1); };
+
+            // keep index in step when the user scrolls by hand
+            let settle;
+            certScroller.addEventListener('scroll', () => {
+                clearTimeout(settle);
+                settle = setTimeout(() => {
+                    const left = certScroller.scrollLeft + cards[0].offsetLeft;
+                    let best = 0, bestDist = Infinity;
+                    cards.forEach((c, i) => { const d = Math.abs(c.offsetLeft - left); if (d < bestDist) { best = i; bestDist = d; } });
+                    index = best;
+                }, 120);
+            }, { passive: true });
+
+            certNext.addEventListener('click', next);
+            certPrev.addEventListener('click', prev);
+
+            const start = () => {
+                if (timer || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+                timer = setInterval(() => { if (!paused) next(); }, 3000);
+            };
+            const pause = () => { paused = true; };
+            const resume = () => { paused = false; };
+
+            ['mouseenter', 'focusin', 'touchstart'].forEach(ev => certScroller.addEventListener(ev, pause, { passive: true }));
+            ['mouseleave', 'focusout'].forEach(ev => certScroller.addEventListener(ev, resume));
+            certScroller.addEventListener('touchend', () => setTimeout(resume, 4000), { passive: true });
+            [certPrev, certNext].forEach(btn => {
+                btn.addEventListener('mouseenter', pause);
+                btn.addEventListener('mouseleave', resume);
+            });
+            start();
         }
     </script>
 </body>
