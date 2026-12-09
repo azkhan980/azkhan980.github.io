@@ -9,8 +9,6 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <link rel="icon" type="image/png" href="logo.png">
     <link rel="apple-touch-icon" href="logo.png">
-    <!-- Tailwind CSS (compiled, no CDN) -->
-    <link rel="stylesheet" href="tailwind.css">
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Google Fonts: Inter & JetBrains Mono -->
@@ -55,6 +53,8 @@
             background: #0ea5e9;
         }
     </style>
+    <!-- Tailwind CSS (compiled, no CDN) -->
+    <link rel="stylesheet" href="tailwind.css">
 </head>
 <body class="antialiased selection:bg-cyanAccent selection:text-navy-950">
 
@@ -1022,140 +1022,163 @@
                     <div class="w-12 h-1 bg-cyanAccent mx-auto rounded-full mt-2"></div>
                 </div>
 
-                <!-- CERTIFICATIONS: grouped by field -->
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch" id="certifications-grid">
-
-                    <div class="p-7 rounded-2xl glass-card border-t-4 border-t-cyanAccent">
-                        <div class="flex items-center justify-between gap-3 pb-4 border-b border-slate-800">
-                            <div class="flex items-center gap-3">
-                                <span class="w-10 h-10 rounded-xl bg-cyanAccent/10 text-cyanAccent flex items-center justify-center text-lg"><i class="fa-solid fa-brain"></i></span>
-                                <h4 class="text-base font-bold text-white">AI, ML &amp; Data</h4>
-                            </div>
-                            <span class="text-[11px] font-mono font-bold px-2.5 py-1 rounded-full bg-cyanAccent/10 text-cyanAccent border border-cyanAccent/30 shrink-0">6 Certificates</span>
-                        </div>
-                        <ul class="mt-1">
-                            <li class="flex items-start gap-3 py-3 border-b border-slate-800/70 last:border-b-0">
-                                <i class="fa-solid fa-circle-check text-cyanAccent text-sm mt-1 shrink-0"></i>
-                                <div>
-                                    <p class="text-sm font-semibold text-white leading-snug">Introduction to Artificial Intelligence</p>
-                                    <p class="text-xs text-slate-400 mt-0.5">University of Helsinki</p>
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-3 py-3 border-b border-slate-800/70 last:border-b-0">
-                                <i class="fa-solid fa-circle-check text-cyanAccent text-sm mt-1 shrink-0"></i>
-                                <div>
-                                    <p class="text-sm font-semibold text-white leading-snug">Basics of Python</p>
-                                    <p class="text-xs text-slate-400 mt-0.5">Cambridge International Qualifications, UK</p>
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-3 py-3 border-b border-slate-800/70 last:border-b-0">
-                                <i class="fa-solid fa-circle-check text-cyanAccent text-sm mt-1 shrink-0"></i>
-                                <div>
-                                    <p class="text-sm font-semibold text-white leading-snug">Machine Learning Algorithms</p>
-                                    <p class="text-xs text-slate-400 mt-0.5">CIQ, UK</p>
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-3 py-3 border-b border-slate-800/70 last:border-b-0">
-                                <i class="fa-solid fa-circle-check text-cyanAccent text-sm mt-1 shrink-0"></i>
-                                <div>
-                                    <p class="text-sm font-semibold text-white leading-snug">AI For Business</p>
-                                    <p class="text-xs text-slate-400 mt-0.5">PayPal - Anthropic</p>
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-3 py-3 border-b border-slate-800/70 last:border-b-0">
-                                <i class="fa-solid fa-circle-check text-cyanAccent text-sm mt-1 shrink-0"></i>
-                                <div>
-                                    <p class="text-sm font-semibold text-white leading-snug">Data Analytics</p>
-                                    <p class="text-xs text-slate-400 mt-0.5">Deloitte - Australia</p>
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-3 py-3 border-b border-slate-800/70 last:border-b-0">
-                                <i class="fa-solid fa-circle-check text-cyanAccent text-sm mt-1 shrink-0"></i>
-                                <div>
-                                    <p class="text-sm font-semibold text-white leading-snug">Data Science</p>
-                                    <p class="text-xs text-slate-400 mt-0.5">British Airways</p>
-                                </div>
-                            </li>
-                        </ul>
+                <!-- CERTIFICATIONS: horizontal scroll cards -->
+                <div class="flex items-center justify-between gap-4 mb-5">
+                    <p class="text-xs font-mono text-slate-400">13 certificates | scroll or use the arrows</p>
+                    <div class="flex gap-2">
+                        <button type="button" id="cert-prev" aria-label="Previous certificates" class="w-10 h-10 rounded-full bg-navy-800 border border-slate-700 text-slate-200 hover:text-cyanAccent hover:border-cyanAccent transition-all"><i class="fa-solid fa-chevron-left text-sm"></i></button>
+                        <button type="button" id="cert-next" aria-label="Next certificates" class="w-10 h-10 rounded-full bg-navy-800 border border-slate-700 text-slate-200 hover:text-cyanAccent hover:border-cyanAccent transition-all"><i class="fa-solid fa-chevron-right text-sm"></i></button>
                     </div>
+                </div>
 
-                    <div class="p-7 rounded-2xl glass-card border-t-4 border-t-violetAccent">
-                        <div class="flex items-center justify-between gap-3 pb-4 border-b border-slate-800">
-                            <div class="flex items-center gap-3">
-                                <span class="w-10 h-10 rounded-xl bg-violetAccent/10 text-violetAccent flex items-center justify-center text-lg"><i class="fa-solid fa-shield-halved"></i></span>
-                                <h4 class="text-base font-bold text-white">Cybersecurity &amp; Tech</h4>
+                <div id="cert-scroller" class="flex gap-5 overflow-x-auto snap-x snap-mandatory pb-5 scroll-smooth">
+                        <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col justify-between min-h-[12rem]">
+                            <div class="flex items-start justify-between gap-3">
+                                <span class="w-11 h-11 rounded-xl bg-cyanAccent/10 text-cyanAccent flex items-center justify-center text-lg"><i class="fa-solid fa-certificate"></i></span>
+                                <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded border bg-cyanAccent/10 border-cyanAccent/30 text-cyanAccent shrink-0">AI</span>
                             </div>
-                            <span class="text-[11px] font-mono font-bold px-2.5 py-1 rounded-full bg-violetAccent/10 text-violetAccent border border-violetAccent/30 shrink-0">4 Certificates</span>
-                        </div>
-                        <ul class="mt-1">
-                            <li class="flex items-start gap-3 py-3 border-b border-slate-800/70 last:border-b-0">
-                                <i class="fa-solid fa-circle-check text-violetAccent text-sm mt-1 shrink-0"></i>
-                                <div>
-                                    <p class="text-sm font-semibold text-white leading-snug">Ethical Hacking</p>
-                                    <p class="text-xs text-slate-400 mt-0.5">PFTP</p>
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-3 py-3 border-b border-slate-800/70 last:border-b-0">
-                                <i class="fa-solid fa-circle-check text-violetAccent text-sm mt-1 shrink-0"></i>
-                                <div>
-                                    <p class="text-sm font-semibold text-white leading-snug">Cybersecurity</p>
-                                    <p class="text-xs text-slate-400 mt-0.5">Asian Development Bank Institute</p>
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-3 py-3 border-b border-slate-800/70 last:border-b-0">
-                                <i class="fa-solid fa-circle-check text-violetAccent text-sm mt-1 shrink-0"></i>
-                                <div>
-                                    <p class="text-sm font-semibold text-white leading-snug">Technology Software Development</p>
-                                    <p class="text-xs text-slate-400 mt-0.5">Citi Group</p>
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-3 py-3 border-b border-slate-800/70 last:border-b-0">
-                                <i class="fa-solid fa-circle-check text-violetAccent text-sm mt-1 shrink-0"></i>
-                                <div>
-                                    <p class="text-sm font-semibold text-white leading-snug">Blockchain and P2P Fundamentals</p>
-                                    <p class="text-xs text-slate-400 mt-0.5">Binance - EBU Luxembourg</p>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div class="p-7 rounded-2xl glass-card border-t-4 border-t-emeraldAccent">
-                        <div class="flex items-center justify-between gap-3 pb-4 border-b border-slate-800">
-                            <div class="flex items-center gap-3">
-                                <span class="w-10 h-10 rounded-xl bg-emeraldAccent/10 text-emeraldAccent flex items-center justify-center text-lg"><i class="fa-solid fa-briefcase"></i></span>
-                                <h4 class="text-base font-bold text-white">Business, ERP &amp; Digital</h4>
+                            <div class="mt-5">
+                                <h4 class="text-base font-bold text-white leading-snug">Introduction to Artificial Intelligence</h4>
+                                <p class="text-xs text-slate-400 mt-1.5">University of Helsinki</p>
                             </div>
-                            <span class="text-[11px] font-mono font-bold px-2.5 py-1 rounded-full bg-emeraldAccent/10 text-emeraldAccent border border-emeraldAccent/30 shrink-0">3 Certificates</span>
+                            <p class="text-[10px] font-mono text-slate-500 mt-4">01 / 13</p>
                         </div>
-                        <ul class="mt-1">
-                            <li class="flex items-start gap-3 py-3 border-b border-slate-800/70 last:border-b-0">
-                                <i class="fa-solid fa-circle-check text-emeraldAccent text-sm mt-1 shrink-0"></i>
-                                <div>
-                                    <p class="text-sm font-semibold text-white leading-snug">Certified Accounting Software Professional (ERP)</p>
-                                    <p class="text-xs text-slate-400 mt-0.5">NED University</p>
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-3 py-3 border-b border-slate-800/70 last:border-b-0">
-                                <i class="fa-solid fa-circle-check text-emeraldAccent text-sm mt-1 shrink-0"></i>
-                                <div>
-                                    <p class="text-sm font-semibold text-white leading-snug">Foundations of Digital Marketing &amp; E-Commerce</p>
-                                    <p class="text-xs text-slate-400 mt-0.5">Google</p>
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-3 py-3 border-b border-slate-800/70 last:border-b-0">
-                                <i class="fa-solid fa-circle-check text-emeraldAccent text-sm mt-1 shrink-0"></i>
-                                <div>
-                                    <p class="text-sm font-semibold text-white leading-snug">Certificate in Information Technology</p>
-                                    <p class="text-xs text-slate-400 mt-0.5">iACT - Habib University</p>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-
+                        <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col justify-between min-h-[12rem]">
+                            <div class="flex items-start justify-between gap-3">
+                                <span class="w-11 h-11 rounded-xl bg-cyanAccent/10 text-cyanAccent flex items-center justify-center text-lg"><i class="fa-brands fa-python"></i></span>
+                                <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded border bg-cyanAccent/10 border-cyanAccent/30 text-cyanAccent shrink-0">Python</span>
+                            </div>
+                            <div class="mt-5">
+                                <h4 class="text-base font-bold text-white leading-snug">Basics of Python</h4>
+                                <p class="text-xs text-slate-400 mt-1.5">Cambridge International Qualifications, UK</p>
+                            </div>
+                            <p class="text-[10px] font-mono text-slate-500 mt-4">02 / 13</p>
+                        </div>
+                        <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col justify-between min-h-[12rem]">
+                            <div class="flex items-start justify-between gap-3">
+                                <span class="w-11 h-11 rounded-xl bg-cyanAccent/10 text-cyanAccent flex items-center justify-center text-lg"><i class="fa-solid fa-brain"></i></span>
+                                <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded border bg-cyanAccent/10 border-cyanAccent/30 text-cyanAccent shrink-0">ML</span>
+                            </div>
+                            <div class="mt-5">
+                                <h4 class="text-base font-bold text-white leading-snug">Machine Learning Algorithms</h4>
+                                <p class="text-xs text-slate-400 mt-1.5">CIQ, UK</p>
+                            </div>
+                            <p class="text-[10px] font-mono text-slate-500 mt-4">03 / 13</p>
+                        </div>
+                        <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-violetAccent flex flex-col justify-between min-h-[12rem]">
+                            <div class="flex items-start justify-between gap-3">
+                                <span class="w-11 h-11 rounded-xl bg-violetAccent/10 text-violetAccent flex items-center justify-center text-lg"><i class="fa-solid fa-robot"></i></span>
+                                <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded border bg-violetAccent/10 border-violetAccent/30 text-violetAccent shrink-0">Applied AI</span>
+                            </div>
+                            <div class="mt-5">
+                                <h4 class="text-base font-bold text-white leading-snug">AI For Business</h4>
+                                <p class="text-xs text-slate-400 mt-1.5">PayPal - Anthropic</p>
+                            </div>
+                            <p class="text-[10px] font-mono text-slate-500 mt-4">04 / 13</p>
+                        </div>
+                        <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-emeraldAccent flex flex-col justify-between min-h-[12rem]">
+                            <div class="flex items-start justify-between gap-3">
+                                <span class="w-11 h-11 rounded-xl bg-emeraldAccent/10 text-emeraldAccent flex items-center justify-center text-lg"><i class="fa-solid fa-chart-line"></i></span>
+                                <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded border bg-emeraldAccent/10 border-emeraldAccent/30 text-emeraldAccent shrink-0">Analytics</span>
+                            </div>
+                            <div class="mt-5">
+                                <h4 class="text-base font-bold text-white leading-snug">Data Analytics</h4>
+                                <p class="text-xs text-slate-400 mt-1.5">Deloitte - Australia</p>
+                            </div>
+                            <p class="text-[10px] font-mono text-slate-500 mt-4">05 / 13</p>
+                        </div>
+                        <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-amber-400 flex flex-col justify-between min-h-[12rem]">
+                            <div class="flex items-start justify-between gap-3">
+                                <span class="w-11 h-11 rounded-xl bg-amber-400/10 text-amber-400 flex items-center justify-center text-lg"><i class="fa-solid fa-plane"></i></span>
+                                <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded border bg-amber-400/10 border-amber-400/30 text-amber-400 shrink-0">Data Science</span>
+                            </div>
+                            <div class="mt-5">
+                                <h4 class="text-base font-bold text-white leading-snug">Data Science</h4>
+                                <p class="text-xs text-slate-400 mt-1.5">British Airways</p>
+                            </div>
+                            <p class="text-[10px] font-mono text-slate-500 mt-4">06 / 13</p>
+                        </div>
+                        <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-rose-400 flex flex-col justify-between min-h-[12rem]">
+                            <div class="flex items-start justify-between gap-3">
+                                <span class="w-11 h-11 rounded-xl bg-rose-500/10 text-rose-400 flex items-center justify-center text-lg"><i class="fa-solid fa-user-ninja"></i></span>
+                                <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded border bg-rose-500/10 border-rose-500/30 text-rose-400 shrink-0">Security</span>
+                            </div>
+                            <div class="mt-5">
+                                <h4 class="text-base font-bold text-white leading-snug">Ethical Hacking</h4>
+                                <p class="text-xs text-slate-400 mt-1.5">PFTP</p>
+                            </div>
+                            <p class="text-[10px] font-mono text-slate-500 mt-4">07 / 13</p>
+                        </div>
+                        <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-violetAccent flex flex-col justify-between min-h-[12rem]">
+                            <div class="flex items-start justify-between gap-3">
+                                <span class="w-11 h-11 rounded-xl bg-violetAccent/10 text-violetAccent flex items-center justify-center text-lg"><i class="fa-solid fa-shield-halved"></i></span>
+                                <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded border bg-violetAccent/10 border-violetAccent/30 text-violetAccent shrink-0">Cyber</span>
+                            </div>
+                            <div class="mt-5">
+                                <h4 class="text-base font-bold text-white leading-snug">Cybersecurity</h4>
+                                <p class="text-xs text-slate-400 mt-1.5">Asian Development Bank Institute</p>
+                            </div>
+                            <p class="text-[10px] font-mono text-slate-500 mt-4">08 / 13</p>
+                        </div>
+                        <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-sky-400 flex flex-col justify-between min-h-[12rem]">
+                            <div class="flex items-start justify-between gap-3">
+                                <span class="w-11 h-11 rounded-xl bg-sky-400/10 text-sky-400 flex items-center justify-center text-lg"><i class="fa-solid fa-laptop-code"></i></span>
+                                <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded border bg-sky-400/10 border-sky-400/30 text-sky-400 shrink-0">Software</span>
+                            </div>
+                            <div class="mt-5">
+                                <h4 class="text-base font-bold text-white leading-snug">Technology Software Development</h4>
+                                <p class="text-xs text-slate-400 mt-1.5">Citi Group</p>
+                            </div>
+                            <p class="text-[10px] font-mono text-slate-500 mt-4">09 / 13</p>
+                        </div>
+                        <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-amber-400 flex flex-col justify-between min-h-[12rem]">
+                            <div class="flex items-start justify-between gap-3">
+                                <span class="w-11 h-11 rounded-xl bg-amber-400/10 text-amber-400 flex items-center justify-center text-lg"><i class="fa-solid fa-cubes"></i></span>
+                                <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded border bg-amber-400/10 border-amber-400/30 text-amber-400 shrink-0">Blockchain</span>
+                            </div>
+                            <div class="mt-5">
+                                <h4 class="text-base font-bold text-white leading-snug">Blockchain and P2P Fundamentals</h4>
+                                <p class="text-xs text-slate-400 mt-1.5">Binance - EBU Luxembourg</p>
+                            </div>
+                            <p class="text-[10px] font-mono text-slate-500 mt-4">10 / 13</p>
+                        </div>
+                        <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-emeraldAccent flex flex-col justify-between min-h-[12rem]">
+                            <div class="flex items-start justify-between gap-3">
+                                <span class="w-11 h-11 rounded-xl bg-emeraldAccent/10 text-emeraldAccent flex items-center justify-center text-lg"><i class="fa-solid fa-calculator"></i></span>
+                                <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded border bg-emeraldAccent/10 border-emeraldAccent/30 text-emeraldAccent shrink-0">ERP</span>
+                            </div>
+                            <div class="mt-5">
+                                <h4 class="text-base font-bold text-white leading-snug">Certified Accounting Software Professional (ERP)</h4>
+                                <p class="text-xs text-slate-400 mt-1.5">NED University</p>
+                            </div>
+                            <p class="text-[10px] font-mono text-slate-500 mt-4">11 / 13</p>
+                        </div>
+                        <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-cyanAccent flex flex-col justify-between min-h-[12rem]">
+                            <div class="flex items-start justify-between gap-3">
+                                <span class="w-11 h-11 rounded-xl bg-cyanAccent/10 text-cyanAccent flex items-center justify-center text-lg"><i class="fa-solid fa-bullhorn"></i></span>
+                                <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded border bg-cyanAccent/10 border-cyanAccent/30 text-cyanAccent shrink-0">Digital</span>
+                            </div>
+                            <div class="mt-5">
+                                <h4 class="text-base font-bold text-white leading-snug">Foundations of Digital Marketing &amp; E-Commerce</h4>
+                                <p class="text-xs text-slate-400 mt-1.5">Google</p>
+                            </div>
+                            <p class="text-[10px] font-mono text-slate-500 mt-4">12 / 13</p>
+                        </div>
+                        <div class="cert-card snap-start shrink-0 w-72 sm:w-80 p-6 rounded-2xl glass-card border-t-4 border-t-violetAccent flex flex-col justify-between min-h-[12rem]">
+                            <div class="flex items-start justify-between gap-3">
+                                <span class="w-11 h-11 rounded-xl bg-violetAccent/10 text-violetAccent flex items-center justify-center text-lg"><i class="fa-solid fa-microchip"></i></span>
+                                <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded border bg-violetAccent/10 border-violetAccent/30 text-violetAccent shrink-0">IT</span>
+                            </div>
+                            <div class="mt-5">
+                                <h4 class="text-base font-bold text-white leading-snug">Certificate in Information Technology</h4>
+                                <p class="text-xs text-slate-400 mt-1.5">iACT - Habib University</p>
+                            </div>
+                            <p class="text-[10px] font-mono text-slate-500 mt-4">13 / 13</p>
+                        </div>
                 </div>
 
                 <!-- CONFERENCES, AWARD & SUMMARY -->
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8 items-stretch">
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10 items-stretch">
                     <div class="p-6 rounded-2xl glass-card space-y-4 border-l-4 border-l-cyanAccent">
                         <div class="flex items-center justify-between gap-2">
                             <h4 class="text-lg font-bold text-white flex items-center gap-2">
@@ -1243,13 +1266,13 @@
                     <div class="grid sm:grid-cols-2 gap-6">
                         
                         <!-- Direct Email Card -->
-                        <a href="mailto:azkhan980@gmail.com?subject=PhD%20Research%20Opportunity" class="p-6 rounded-2xl glass-card flex items-center gap-5 hover:border-cyanAccent/50 transition-all group">
+                        <a href="mailto:azkhan980@gmail.com?subject=PhD%20Research%20Opportunity" class="min-w-0 p-6 rounded-2xl glass-card flex items-center gap-5 hover:border-cyanAccent/50 transition-all group">
                             <div class="w-14 h-14 rounded-2xl bg-cyanAccent/10 text-cyanAccent flex items-center justify-center text-2xl group-hover:scale-110 transition-transform shrink-0">
                                 <i class="fa-solid fa-envelope"></i>
                             </div>
-                            <div>
+                            <div class="min-w-0">
                                 <p class="text-xs text-slate-400 font-mono">Direct Email</p>
-                                <p class="text-base font-bold text-white group-hover:text-cyanAccent transition-colors">
+                                <p class="text-base font-bold text-white group-hover:text-cyanAccent transition-colors break-all">
                                     azkhan980@gmail.com
                                 </p>
                                 <p class="text-[11px] text-slate-400 mt-0.5">Click to open default email client</p>
@@ -1257,13 +1280,13 @@
                         </a>
 
                         <!-- Direct Phone Card -->
-                        <a href="tel:+13465932552" class="p-6 rounded-2xl glass-card flex items-center gap-5 hover:border-violetAccent/50 transition-all group">
+                        <a href="tel:+13465932552" class="min-w-0 p-6 rounded-2xl glass-card flex items-center gap-5 hover:border-violetAccent/50 transition-all group">
                             <div class="w-14 h-14 rounded-2xl bg-violetAccent/10 text-violetAccent flex items-center justify-center text-2xl group-hover:scale-110 transition-transform shrink-0">
                                 <i class="fa-solid fa-phone"></i>
                             </div>
-                            <div>
+                            <div class="min-w-0">
                                 <p class="text-xs text-slate-400 font-mono">Phone Contact</p>
-                                <p class="text-base font-bold text-white group-hover:text-violetAccent transition-colors">
+                                <p class="text-base font-bold text-white group-hover:text-violetAccent transition-colors break-all">
                                     +1 (346) 593-2552
                                 </p>
                                 <p class="text-[11px] text-slate-400 mt-0.5">Click to place direct call</p>
@@ -1271,11 +1294,11 @@
                         </a>
 
                         <!-- Academic Mobility Card -->
-                        <div class="p-6 rounded-2xl glass-card flex items-center gap-5">
+                        <div class="min-w-0 p-6 rounded-2xl glass-card flex items-center gap-5">
                             <div class="w-14 h-14 rounded-2xl bg-emeraldAccent/10 text-emeraldAccent flex items-center justify-center text-2xl shrink-0">
                                 <i class="fa-solid fa-earth-americas"></i>
                             </div>
-                            <div>
+                            <div class="min-w-0">
                                 <p class="text-xs text-slate-400 font-mono">Academic Mobility</p>
                                 <p class="text-base font-bold text-white mt-0.5">Open to Global Relocation</p>
                                 <p class="text-[11px] text-slate-400 mt-0.5">Seeking fully funded PhD positions worldwide</p>
@@ -1283,13 +1306,13 @@
                         </div>
 
                         <!-- LinkedIn Profile Card -->
-                        <a href="https://www.linkedin.com/in/azeemahmedkhan/" target="_blank" rel="noopener noreferrer" class="p-6 rounded-2xl glass-card flex items-center gap-5 hover:border-cyanAccent/50 transition-all group">
+                        <a href="https://www.linkedin.com/in/azeemahmedkhan/" target="_blank" rel="noopener noreferrer" class="min-w-0 p-6 rounded-2xl glass-card flex items-center gap-5 hover:border-cyanAccent/50 transition-all group">
                             <div class="w-14 h-14 rounded-2xl bg-[#0A66C2]/20 text-[#0A66C2] flex items-center justify-center text-2xl group-hover:scale-110 transition-transform shrink-0">
                                 <i class="fa-brands fa-linkedin-in"></i>
                             </div>
-                            <div>
+                            <div class="min-w-0">
                                 <p class="text-xs text-slate-400 font-mono">LinkedIn Profile</p>
-                                <p class="text-base font-bold text-white group-hover:text-cyanAccent transition-colors">
+                                <p class="text-base font-bold text-white group-hover:text-cyanAccent transition-colors break-all">
                                     linkedin.com/in/azeemahmedkhan
                                 </p>
                                 <p class="text-[11px] text-slate-400 mt-0.5">Connect for research &amp; professional inquiries</p>
@@ -1347,6 +1370,15 @@
                     menuIcon.classList.add('fa-bars');
                 });
             });
+        }
+
+        const certScroller = document.getElementById('cert-scroller');
+        const certPrev = document.getElementById('cert-prev');
+        const certNext = document.getElementById('cert-next');
+        if (certScroller && certPrev && certNext) {
+            const step = () => Math.round(certScroller.clientWidth * 0.8);
+            certPrev.addEventListener('click', () => certScroller.scrollBy({ left: -step(), behavior: 'smooth' }));
+            certNext.addEventListener('click', () => certScroller.scrollBy({ left: step(), behavior: 'smooth' }));
         }
     </script>
 </body>
