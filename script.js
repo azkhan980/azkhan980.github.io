@@ -15,23 +15,26 @@ const menuIcon = document.getElementById('menu-icon');
 const mobileLinks = document.querySelectorAll('.mobile-link');
 
 if (menuBtn && mobileMenu && menuIcon) {
+    const setMenu = (open) => {
+        mobileMenu.classList.toggle('hidden', !open);
+        menuIcon.classList.toggle('fa-xmark', open);
+        menuIcon.classList.toggle('fa-bars', !open);
+        menuBtn.setAttribute('aria-expanded', String(open));
+    };
+
     menuBtn.addEventListener('click', () => {
-        mobileMenu.classList.toggle('hidden');
-        if (mobileMenu.classList.contains('hidden')) {
-            menuIcon.classList.remove('fa-xmark');
-            menuIcon.classList.add('fa-bars');
-        } else {
-            menuIcon.classList.remove('fa-bars');
-            menuIcon.classList.add('fa-xmark');
-        }
+        setMenu(mobileMenu.classList.contains('hidden'));
     });
 
     mobileLinks.forEach(link => {
-        link.addEventListener('click', () => {
-            mobileMenu.classList.add('hidden');
-            menuIcon.classList.remove('fa-xmark');
-            menuIcon.classList.add('fa-bars');
-        });
+        link.addEventListener('click', () => setMenu(false));
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+            setMenu(false);
+            menuBtn.focus();
+        }
     });
 }
 
