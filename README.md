@@ -15,6 +15,7 @@ Personal portfolio website of **Azeem Ahmed Khan**, MSc Data Science (University
 | `fonts/` | Inter, JetBrains Mono and a subset of Font Awesome icons |
 | `Azeem_Ahmed_Khan_CV.pdf` | Current CV (linked from the Download CV buttons) |
 | `404.html`, `robots.txt`, `sitemap.xml` | Error page and search-engine files |
+| `tools/check_site.py` | Pre-upload checker (Python, standard library only) |
 
 ## Security notes
 
@@ -22,6 +23,15 @@ Personal portfolio website of **Azeem Ahmed Khan**, MSc Data Science (University
 - No third-party scripts, fonts or trackers
 - External links use `rel="noopener noreferrer"`
 - Security reports: see [SECURITY.md](SECURITY.md)
+
+## Checking the site before uploading
+
+```
+python3 tools/check_site.py            # report problems
+python3 tools/check_site.py --sitemap  # also refresh the sitemap date
+```
+
+It looks for missing files, dead `#anchors`, duplicate ids, images without alt text, third-party resources that the CSP would block, broken structured data and missing SEO tags. It exits with code 1 if anything is wrong.
 
 ## Updating the CV
 
