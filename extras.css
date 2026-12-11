@@ -48,8 +48,3 @@
 :focus-visible{outline:2px solid #0ea5e9;outline-offset:3px;border-radius:4px}
 .skip-link{position:absolute;left:1rem;top:-4rem;z-index:100;padding:.6rem 1rem;border-radius:.75rem;background:#0ea5e9;color:#070a12;font-weight:700;font-size:.875rem;transition:top .15s}
 .skip-link:focus{top:1rem}
-
-/* Hero photo caption badge: keeps 11px text on one line */
-.hero-badge{left:.75rem;right:.75rem;bottom:.75rem;padding:.625rem;gap:.5rem}
-.badge-icon{width:2rem;height:2rem}
-@media(max-width:639px){.hero-photo{width:min(19.5rem,calc(100vw - 2rem))}}
