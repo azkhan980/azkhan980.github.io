@@ -48,3 +48,10 @@
 :focus-visible{outline:2px solid #0ea5e9;outline-offset:3px;border-radius:4px}
 .skip-link{position:absolute;left:1rem;top:-4rem;z-index:100;padding:.6rem 1rem;border-radius:.75rem;background:#0ea5e9;color:#070a12;font-weight:700;font-size:.875rem;transition:top .15s}
 .skip-link:focus{top:1rem}
+
+/* Publications: shorter cards (same colours, fonts and text sizes) */
+#publications .glass-card{padding:1.25rem 1.5rem}
+#publications .glass-card>*+*{margin-top:.875rem}
+#publications .glass-card>div:first-child>*+*{margin-top:.5rem}
+#publications .glass-card>div:last-child{padding-top:.75rem}
+#publications .glass-card p.text-sm{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}
