@@ -55,3 +55,4 @@
 #publications .glass-card>div:first-child>*+*{margin-top:.5rem}
 #publications .glass-card>div:last-child{padding-top:.75rem}
 #publications .glass-card p.text-sm{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}
+#publications .grid{grid-auto-rows:1fr}
