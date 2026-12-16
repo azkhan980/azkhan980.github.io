@@ -56,3 +56,6 @@
 #publications .glass-card>div:last-child{padding-top:.75rem}
 #publications .glass-card p.text-sm{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}
 #publications .grid{grid-auto-rows:1fr}
+
+/* Hero badge: keep the "Seeking fully funded PhD positions" line on one row on wide screens */
+@media (min-width:1240px){#home .inline-flex.rounded-full{white-space:nowrap}}
