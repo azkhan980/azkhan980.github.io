@@ -64,7 +64,7 @@
 .pte-wrap{max-width:80rem;margin:2rem auto 0;padding:0 1rem}
 @media(min-width:640px){.pte-wrap{padding:0 1.5rem}}
 @media(min-width:1024px){.pte-wrap{padding:0 2rem}}
-.pte-card{display:flex;align-items:center;gap:2.5rem;padding:1.75rem 2rem;border-radius:1rem}
+.pte-card{display:flex;flex-direction:column;gap:1.25rem;padding:1.75rem 2rem;border-radius:1rem}
 .pte-ring{position:relative;width:6.5rem;height:6.5rem;flex:none}
 .pte-svg{width:100%;height:100%;display:block}
 .pte-center{position:absolute;top:0;right:0;bottom:0;left:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.15}
@@ -111,3 +111,6 @@
 .pte-lang{padding:.5rem .6rem;gap:.5rem}.pte-script{min-width:2.2rem;font-size:1rem}
 @media(max-width:900px){.pte-langs2{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:560px){.pte-langs2{grid-template-columns:repeat(2,1fr)}}
+.pte-main{display:flex;align-items:center;gap:2.5rem;padding-top:1.25rem;border-top:1px solid rgba(51,65,85,.7)}
+.pte-langrow{padding:0;border:0}
+@media(max-width:560px){.pte-main{flex-direction:column}}
