@@ -59,3 +59,14 @@
 
 /* Hero badge: keep the "Seeking fully funded PhD positions" line on one row on wide screens */
 @media (min-width:1240px){#home .inline-flex.rounded-full{white-space:nowrap}}
+
+/* PTE Academic block */
+.pte-wrap{max-width:44rem;margin:3rem auto 0;padding:0 1rem}
+.pte-card{display:flex;align-items:center;gap:1.5rem;padding:1.25rem 1.5rem;border-radius:1rem}
+.pte-ring{position:relative;width:6.5rem;height:6.5rem;flex:none}
+.pte-svg{width:100%;height:100%;display:block}
+.pte-center{position:absolute;top:0;right:0;bottom:0;left:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.15}
+.pte-info{display:flex;flex-direction:column;gap:.6rem;min-width:0}
+.pte-chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.pte-langs{padding-top:.6rem;border-top:1px solid rgba(51,65,85,.7)}
+@media(max-width:560px){.pte-card{flex-direction:column;text-align:center}.pte-chips{justify-content:center}}
