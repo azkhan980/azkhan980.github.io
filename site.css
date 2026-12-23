@@ -119,5 +119,14 @@ main{overflow-x:clip}.me span span{white-space:nowrap}
 /* four project cards, two by two */
 @media(min-width:821px){.p3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
+/* publications: three by three, last one coming soon */
+.pc.soon{align-items:center;justify-content:center;text-align:center;gap:16px;min-height:220px;background:rgba(255,255,255,.55);box-shadow:none;border:2px dashed #b9c9e6}.pc.soon svg{width:58px;height:58px;padding:15px;border-radius:19px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;background:linear-gradient(140deg,#22b8f0,#3f6ff2 55%,#7c3aed)}.pc.soon h3{margin:0;font-size:22px}@media(min-width:821px) and (max-width:1099px){.pc.soon{grid-column:1/-1}}
+@media(min-width:1100px){.gr{grid-template-columns:repeat(6,minmax(0,1fr))}.pc{grid-column:span 2;padding:24px}.pc h3{font-size:18px}.pc p{font-size:14.5px}.top{font-size:13.5px}.st{padding:5px 11px}.tg span{font-size:12.5px;padding:5px 9px}.lk a{font-size:14px;padding:10px 14px}}
+
+/* Read Paper stays dark, Code Repository is always outlined */
+.lk a.code,.lk a+a.code{background:#fff;color:#0f1b33;box-shadow:inset 0 0 0 1.5px #b7c5da}.lk a.code:hover{background:var(--plum);color:#fff;box-shadow:none}
+
+.rev .st.ur{background:#ffedc7;color:#7c4a03}
+
 /* page not found */
 .nf{min-height:100vh;display:grid;place-content:center;justify-items:center;text-align:center;padding:24px;background:var(--night);color:#fff;background-image:radial-gradient(700px 500px at 80% 100%,rgba(37,82,214,.5),transparent 70%)}.nf .k{color:#7dd3fc;margin:18px 0 0}.nf .sub{margin-bottom:26px}
