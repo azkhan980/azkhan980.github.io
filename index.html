@@ -28,7 +28,7 @@
     <!-- Compiled Tailwind CSS (includes all custom styles) -->
     <link rel="stylesheet" href="tailwind.css">
     <!-- Self-hosted fonts, icons, focus styles -->
-    <link rel="stylesheet" href="extras.css?v=20261223a">
+    <link rel="stylesheet" href="extras.css?v=20261223e">
     <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 
 
@@ -762,7 +762,7 @@
                             </div>
                         <div class="pte-main">
                         <div class="pte-ring">
-                            <svg viewBox="0 0 100 100" class="pte-svg" role="img" aria-label="PTE Academic result awaited: Listening, Reading, Speaking, Writing"><circle cx="50" cy="50" r="40" fill="none" stroke="#9ca3af" stroke-opacity="0.9" stroke-width="9" stroke-dasharray="57.83 193.50" transform="rotate(-86.42 50 50)"/><circle cx="50" cy="50" r="40" fill="none" stroke="#d946ef" stroke-opacity="0.9" stroke-width="9" stroke-dasharray="57.83 193.50" transform="rotate(3.58 50 50)"/><circle cx="50" cy="50" r="40" fill="none" stroke="#d4e157" stroke-opacity="0.9" stroke-width="9" stroke-dasharray="57.83 193.50" transform="rotate(93.58 50 50)"/><circle cx="50" cy="50" r="40" fill="none" stroke="#4f7cff" stroke-opacity="0.9" stroke-width="9" stroke-dasharray="57.83 193.50" transform="rotate(183.58 50 50)"/></svg>
+                            <div class="pte-3d" role="img" aria-label="PTE Academic result awaited: Listening, Reading, Speaking, Writing"><div class="pte-spin"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
                             <div class="pte-center"><span class="text-[10px] font-mono text-slate-400 uppercase">Result</span><span class="text-sm font-extrabold text-white">Awaited</span></div>
                         </div>
                         <div class="pte-info">
@@ -944,8 +944,8 @@
                     <p class="text-xs font-mono text-slate-400">16 certificates | hover to pause</p>
                 </div>
 
-                <div id="cert-marquee" class="cert-marquee">
-                <div id="cert-track" class="cert-track">
+                <div id="cert-ring" class="cert-ring">
+                <div class="cert-items">
 
                     <div class="cert-card p-4 rounded-2xl glass-card flex flex-col gap-3">
                         <div class="flex items-start justify-between gap-3">
@@ -1158,6 +1158,8 @@
                 </div>
                 </div>
 
+                <div class="cert-arrows"><button id="cert-prev" type="button" aria-label="Previous certificate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><button id="cert-next" type="button" aria-label="Next certificate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
+
                 <!-- GLOBAL CONFERENCES, HONORS & SUMMARY -->
                 <div class="grid md:grid-cols-2 gap-6 mt-10 items-stretch">
 
@@ -1309,6 +1311,6 @@
     </footer>
 
     <!-- SCRIPT LOGIC -->
-    <script src="script.js" defer></script>
+    <script src="script.js?v=20261223e" defer></script>
 </body>
 </html>
