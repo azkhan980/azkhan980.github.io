@@ -114,3 +114,12 @@
 .pte-main{display:flex;align-items:center;gap:2.5rem;padding-top:1.25rem;border-top:1px solid rgba(51,65,85,.7)}
 .pte-langrow{padding:0;border:0}
 @media(max-width:560px){.pte-main{flex-direction:column}}
+
+/* web design diploma strip */
+.dip-card{border-radius:1rem;padding:1.5rem 1.75rem;display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between}
+.dip-main{flex:1 1 20rem;min-width:0}
+.dip-side{display:flex;flex-direction:column;align-items:flex-end;gap:.75rem}
+.dip-tags{justify-content:flex-end}
+@media (max-width:767px){.dip-side{align-items:flex-start}.dip-tags{justify-content:flex-start}}
+/* 16 cards: same scroll speed as before */
+.cert-track{animation-duration:68s}
