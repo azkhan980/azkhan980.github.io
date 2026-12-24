@@ -54,8 +54,6 @@ if(!calm){D.body.classList.remove('flat');
 }
 // ---- timeline fills as you scroll past it
 const tl=D.querySelector('.tl'),fl=tl.querySelector('.fl');const onT=()=>{const b=tl.getBoundingClientRect();fl.style.transform=`scaleY(${calm?1:Math.max(0,Math.min(1,(innerHeight*.62-b.top)/b.height))})`};addEventListener('scroll',onT,{passive:true});onT();
-// ---- certificate rows: repeat each row once so the loop is seamless
-if(!calm)for(const w of D.querySelectorAll('.rw'))for(const c of [...w.children]){const k=c.cloneNode(true);k.setAttribute('aria-hidden','true');w.append(k)}
 // ---- phone menu
 const mb=$('mb'),mm=$('mm'),men=o=>{mm.classList.toggle('open',o);mb.setAttribute('aria-expanded',String(o))};mb.onclick=()=>men(!mm.classList.contains('open'));mm.onclick=e=>{if(e.target.closest('a'))men(false)};addEventListener('keydown',e=>{if(e.key==='Escape'&&mm.classList.contains('open')){men(false);mb.focus()}});
 $('year').textContent=new Date().getFullYear();
