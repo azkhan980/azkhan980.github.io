@@ -152,3 +152,15 @@ main{overflow-x:clip}.me span span{white-space:nowrap}
 /* research cards: same width, shorter; icon and title on one line */
 .ac{display:grid;grid-template-columns:auto 1fr;gap:14px 9px;align-items:center;align-content:start;height:212px;padding:22px}.ac svg{width:38px;height:38px;padding:9px;border-radius:12px}.ac h4{margin:0;line-height:1.2;white-space:nowrap}.ac p{grid-column:1/-1}
 @media(min-width:701px){.ring{height:300px}}
+
+/* tidy text: no stretched word gaps in narrow cards, no single word left alone */
+.ac p,.pc>p:not(.au):not(.ven),.eb>p:not(.k2),.pp p{text-align:left;-webkit-hyphens:none;hyphens:none;text-wrap:pretty}
+.bd,.about div>p:not(.k),.box>p,.jc li{text-wrap:pretty}.box p:last-child{max-width:none}
+@media(min-width:821px){.about{grid-template-columns:.8fr 1.42fr}}
+.eg>.ed:not(.dip):not(.lp) .eh .bg{justify-self:end}
+.fx li{gap:14px}.fx li>span:first-child{text-wrap:balance}.fx li>span+span{flex:none}
+.bt a{text-align:center;text-wrap:balance}
+@media(max-width:560px){.ls li:last-child:nth-child(odd){grid-column:1/-1}}
+@media(max-width:700px){.ring ul{padding-bottom:84px;margin-bottom:-44px}.ar{position:relative}}
+.eh .pl,.cc p,.pc .ven,.pc .au{text-wrap:balance}
+@media(max-width:820px){.bd,.about div>p:not(.k),.box>p,.jc li{text-align:left;-webkit-hyphens:none;hyphens:none}}
