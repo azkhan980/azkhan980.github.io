@@ -144,6 +144,7 @@ main{overflow-x:clip}.me span span{white-space:nowrap}
 @media(max-width:1000px){.all .pi{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:720px){.all .pi{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:calc(100% - 32px)}.all .cc{padding:14px;min-height:0;border-radius:18px}.all .ct svg{width:34px;height:34px;padding:8px}.all .ct span{font-size:11px;padding:4px 8px}.all .cc h3{font-size:14px;overflow-wrap:anywhere}.all .cc p{font-size:12.5px}}.flat .rw{cursor:auto;user-select:auto}
 
 /* certificates: the tag is a ribbon across the top corner */
+@media(min-width:1001px){.all .dp{grid-column:1/-1;justify-self:center;width:calc((100% - 48px)/4)}}@media(max-width:720px){.all .dp{grid-column:1/-1;justify-self:center;width:calc((100% - 12px)/2)}}
 .pi{transform:none}
 .cc{position:relative;overflow:hidden}.ct span,.all .ct span{position:absolute;right:-40px;top:23px;width:156px;padding:0;border-radius:0;text-align:center;transform:rotate(38deg);font-size:12.5px;line-height:27px;color:#fff;background:linear-gradient(90deg,#1c8fd6,#3f6ff2 50%,#6d3ae0);box-shadow:0 6px 12px -6px rgba(16,42,100,.6)}
 @media(max-width:720px){.all .ct span{right:-39px;top:18px;width:138px;font-size:11px;line-height:22px}}
