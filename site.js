@@ -54,6 +54,16 @@ if(!calm){D.body.classList.remove('flat');
 }
 // ---- timeline fills as you scroll past it
 const tl=D.querySelector('.tl'),fl=tl.querySelector('.fl');const onT=()=>{const b=tl.getBoundingClientRect();fl.style.transform=`scaleY(${calm?1:Math.max(0,Math.min(1,(innerHeight*.62-b.top)/b.height))})`};addEventListener('scroll',onT,{passive:true});onT();
+// ---- certificate rows: repeat each row once so the loop is seamless
+if(!calm)for(const w of D.querySelectorAll('.rw'))for(const c of [...w.children]){const k=c.cloneNode(true);k.setAttribute('aria-hidden','true');w.append(k)}
+// ---- certificate rows: each moves by itself and can be dragged on its own
+if(!calm){const p=D.querySelector('.pl3');let seen=false,last=0;new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(p);
+ const R=[...p.querySelectorAll('.rw')].map((e,i)=>{const r={e,d:i%2?-1:1,x:0,s:0,to:0,drag:null,hold:0,v:1,g:1};
+  e.addEventListener('pointerenter',v=>{if(v.pointerType==='mouse')r.g=.3});e.addEventListener('pointerleave',()=>r.g=1);
+  e.addEventListener('pointerdown',v=>{if(v.button||p.parentNode.classList.contains('all'))return;r.drag={x:v.clientX,t:r.to};e.classList.add('dr');e.setPointerCapture(v.pointerId)});e.addEventListener('pointermove',v=>{if(r.drag)r.to=r.drag.t-(v.clientX-r.drag.x)*1.1});
+  const up=()=>{if(!r.drag)return;r.drag=null;e.classList.remove('dr');r.hold=1;clearTimeout(r.k);r.k=setTimeout(()=>r.hold=0,2500)};e.addEventListener('pointerup',up);e.addEventListener('pointercancel',up);return r});
+ const go=n=>{const dt=Math.min(60,n-last);last=n;if(seen&&!p.parentNode.classList.contains('all'))for(const r of R){const w=(r.e.scrollWidth+18)/2;r.s+=(r.to-r.s)*(1-Math.pow(.88,dt/16.7));r.v+=(r.g-r.v)*(1-Math.pow(.93,dt/16.7));if(!r.drag&&!r.hold)r.x+=r.d*r.v*w/60000*dt;r.e.style.transform=`translateX(${-(((r.x+r.s)%w+w)%w)}px)`}requestAnimationFrame(go)};requestAnimationFrame(go);
+ const b=$('ca'),c=p.parentNode;b.onclick=()=>{const o=c.classList.toggle('all');b.setAttribute('aria-expanded',String(o));b.firstElementChild.textContent=o?'Show less':'Show all 16 certificates';if(o)for(const r of R)r.e.style.transform='';else c.scrollIntoView({block:'start',behavior:'smooth'})}}
 // ---- phone menu
 const mb=$('mb'),mm=$('mm'),men=o=>{mm.classList.toggle('open',o);mb.setAttribute('aria-expanded',String(o))};mb.onclick=()=>men(!mm.classList.contains('open'));mm.onclick=e=>{if(e.target.closest('a'))men(false)};addEventListener('keydown',e=>{if(e.key==='Escape'&&mm.classList.contains('open')){men(false);mb.focus()}});
 $('year').textContent=new Date().getFullYear();
