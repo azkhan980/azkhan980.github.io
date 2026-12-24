@@ -148,3 +148,7 @@ main{overflow-x:clip}.me span span{white-space:nowrap}
 .pi{transform:none}
 .cc{position:relative;overflow:hidden}.ct span,.all .ct span{position:absolute;right:-40px;top:23px;width:156px;padding:0;border-radius:0;text-align:center;transform:rotate(38deg);font-size:12.5px;line-height:27px;color:#fff;background:linear-gradient(90deg,#1c8fd6,#3f6ff2 50%,#6d3ae0);box-shadow:0 6px 12px -6px rgba(16,42,100,.6)}
 @media(max-width:720px){.all .ct span{right:-39px;top:18px;width:138px;font-size:11px;line-height:22px}}
+
+/* research cards: same width, shorter; icon and title on one line */
+.ac{display:grid;grid-template-columns:auto 1fr;gap:14px 9px;align-items:center;align-content:start;height:212px;padding:22px}.ac svg{width:38px;height:38px;padding:9px;border-radius:12px}.ac h4{margin:0;line-height:1.2;white-space:nowrap}.ac p{grid-column:1/-1}
+@media(min-width:701px){.ring{height:300px}}
