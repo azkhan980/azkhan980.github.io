@@ -121,3 +121,7 @@ main{overflow-x:clip}.me span span{white-space:nowrap}
 .eg>.ed:not(.dip) .eh h3{font-size:21px;margin-top:6px}.eg>.ed:not(.dip):not(.lp) .eh{grid-template-columns:auto auto;justify-content:space-between;align-items:center}.eg>.ed:not(.dip):not(.lp) .eh .bg{grid-row:1;grid-column:2;font-size:13px;padding:6px 11px}.eg>.ed:not(.dip):not(.lp) .eh h3{grid-column:1/-1}
 .eg .eb h4{font-size:16.5px}.eg .kv div{font-size:14px}
 @media(max-width:1000px){.eg{grid-template-columns:minmax(0,1fr)}}
+.bd,.about div>p:not(.k),.box>p,.ac p,.pc>p:not(.au):not(.ven),.eb>p:not(.k2),.jc li,.pp p{text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2}
+@media(max-width:700px){.jc li{text-align:left}}
+@media(min-width:1100px){.p3 .pp>p{text-align:left;hyphens:none}}
+.box p:last-child{max-width:none}
