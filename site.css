@@ -152,3 +152,11 @@ main{overflow-x:clip}.me span span{white-space:nowrap}
 /* research cards: same width, shorter; icon and title on one line */
 .ac{display:grid;grid-template-columns:auto 1fr;gap:14px 9px;align-items:center;align-content:start;height:212px;padding:22px}.ac svg{width:38px;height:38px;padding:9px;border-radius:12px}.ac h4{margin:0;line-height:1.2;white-space:nowrap}.ac p{grid-column:1/-1}
 @media(min-width:701px){.ring{height:300px}}
+
+.bxw{background:#fff;border-radius:28px;margin-top:36px;padding-bottom:clamp(26px,3vw,38px);overflow:hidden;box-shadow:0 1px 0 #fff inset,0 40px 70px -46px rgba(16,42,100,.45),0 0 0 1px var(--line)}
+.bxw .box{margin-top:0;background:none;box-shadow:none;border-radius:0;padding-bottom:0}
+.bxw .ring{margin-top:14px}
+.bxw .box p:last-child{max-width:none}
+@media(min-width:761px){.bxw{padding-bottom:10px}.bxw .ar{position:relative;z-index:3;height:0;align-items:center;justify-content:space-between;padding-inline:clamp(12px,3vw,38px);transform:translateY(-158px);pointer-events:none}.bxw .ar button{pointer-events:auto}}
+@media(min-width:761px) and (max-width:1000px){.bxw .ar{padding-inline:8px}.bxw .ar button{width:40px;height:40px;border-radius:13px}}
+@media(max-width:760px){.bxw .ring{margin-inline:0}.bxw .ring ul{padding-inline:22px}.bxw .ac{box-shadow:0 0 0 1px var(--line),0 18px 26px -20px rgba(16,42,100,.5)}}
