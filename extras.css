@@ -152,3 +152,8 @@
 .pte-spin i:nth-child(1){transform:translateZ(-8px)}.pte-spin i:nth-child(2){transform:translateZ(-7px)}.pte-spin i:nth-child(3){transform:translateZ(-6px)}.pte-spin i:nth-child(4){transform:translateZ(-5px)}.pte-spin i:nth-child(5){transform:translateZ(-4px)}.pte-spin i:nth-child(6){transform:translateZ(-3px)}.pte-spin i:nth-child(7){transform:translateZ(-2px)}.pte-spin i:nth-child(8){transform:translateZ(-1px)}.pte-spin i:nth-child(9){transform:translateZ(0px)}.pte-spin i:nth-child(10){transform:translateZ(1px)}.pte-spin i:nth-child(11){transform:translateZ(2px)}.pte-spin i:nth-child(12){transform:translateZ(3px)}.pte-spin i:nth-child(13){transform:translateZ(4px)}.pte-spin i:nth-child(14){transform:translateZ(5px)}.pte-spin i:nth-child(15){transform:translateZ(6px)}.pte-spin i:nth-child(16){transform:translateZ(7px)}
 .pte-ring .pte-center{z-index:1}
 @media (prefers-reduced-motion:reduce){.pte-spin{animation:none}}
+
+/* coming soon card and photo without a label (30 Dec 2026) */
+.soon-card{min-height:200px;border:2px dashed rgba(14,165,233,.4);background:rgba(15,23,42,.35)}
+#publications .glass-card p.text-sm{-webkit-line-clamp:none;line-clamp:none;display:block;overflow:visible}
+@media(max-width:767px){#publications .grid{grid-auto-rows:auto}}
