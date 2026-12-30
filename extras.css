@@ -153,6 +153,8 @@
 .pte-ring .pte-center{z-index:1}
 @media (prefers-reduced-motion:reduce){.pte-spin{animation:none}}
 
+/* four work projects in one row on computers */
+@media(min-width:1024px){.work-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:1.25rem;width:min(76rem,100vw - 4rem);position:relative;left:50%;transform:translateX(-50%)}}
 /* coming soon card and photo without a label (30 Dec 2026) */
 .soon-card{min-height:200px;border:2px dashed rgba(14,165,233,.4);background:rgba(15,23,42,.35)}
 #publications .glass-card p.text-sm{-webkit-line-clamp:none;line-clamp:none;display:block;overflow:visible}
