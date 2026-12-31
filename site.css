@@ -190,3 +190,7 @@ main{overflow-x:clip}.me span span{white-space:nowrap}
 .ls .sc[lang=ur],.ls .sc[lang=ar]{font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","Geeza Pro",sans-serif;font-weight:700;position:relative;top:-2px}
 .ls .sc[lang=ur]{font-size:22px;line-height:1.25}.ls .sc[lang=ar]{font-size:20px;line-height:1.38}.ls .sc[lang=hi]{font-size:17.5px;line-height:1.57}
 @media(max-width:360px){.ls .sc[lang=ur]{font-size:18px;line-height:1.53}.ls .sc[lang=ar]{font-size:16px;line-height:1.72}.ls .sc[lang=hi]{font-size:15px;line-height:1.85}}
+/* conferences on their own, full width */
+.g2.g1{grid-template-columns:minmax(0,1fr)}
+@media(min-width:821px){.g1 .fx ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}}
+.g1 .fx li span+span{flex:none}
