@@ -186,3 +186,7 @@ main{overflow-x:clip}.me span span{white-space:nowrap}
 .ls .lv{grid-column:1/-1;height:18px;margin-top:5px}.lv i{border-radius:3px}
 @media(max-width:480px){.ls li b,.ls li b+span{grid-column:1/-1;text-align:left}.ls .cf{right:12px}}
 @media(max-width:360px){.ls .sc{font-size:15px;line-height:1.85}.ls .cf{right:9px;padding:2px 6px}}
+/* same visual size for every script (31 Dec) */
+.ls .sc[lang=ur],.ls .sc[lang=ar]{font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","Geeza Pro",sans-serif;font-weight:700;position:relative;top:-2px}
+.ls .sc[lang=ur]{font-size:22px;line-height:1.25}.ls .sc[lang=ar]{font-size:20px;line-height:1.38}.ls .sc[lang=hi]{font-size:17.5px;line-height:1.57}
+@media(max-width:360px){.ls .sc[lang=ur]{font-size:18px;line-height:1.53}.ls .sc[lang=ar]{font-size:16px;line-height:1.72}.ls .sc[lang=hi]{font-size:15px;line-height:1.85}}
