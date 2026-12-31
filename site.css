@@ -194,3 +194,4 @@ main{overflow-x:clip}.me span span{white-space:nowrap}
 .g2.g1{grid-template-columns:minmax(0,1fr)}
 @media(min-width:821px){.g1 .fx ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}}
 .g1 .fx li span+span{flex:none}
+@media(max-width:520px){.g1 .fx li{flex-direction:column;gap:2px}.g1 .fx li span+span{text-align:left;font-size:15px}}
